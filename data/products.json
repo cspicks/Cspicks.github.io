@@ -2,64 +2,86 @@
   "meta": {
     "updatedAt": "2026-12-12",
     "howto": "쿠팡파트너스에서 상품 링크(link.coupang.com/a/...)를 만들어 partnerUrl에 붙여넣으면 코드 수정 없이 반영됩니다.",
-    "partnerTag": "",
+    "partnerTag": "AF2968307",
     "notice": "이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다."
   },
   "items": {
     "refrigerator": {
       "label": "냉장고 1등급 최저가 보기",
       "keyword": "냉장고 1등급",
-      "partnerUrl": ""
+      "product": "캐리어 클라윈드 슬림 1등급 255L 2도어 냉장고 방문설치, KRNT255SEM3",
+      "price": "409,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlC6rDo7w"
     },
     "kimchi": {
       "label": "김치냉장고 1등급 보기",
       "keyword": "김치냉장고 1등급",
-      "partnerUrl": ""
+      "product": "1등급 위니아 딤채뚜껑형 221L 대용량 김치냉장고(김치통 8개포함) 폐가전수거, 루센트실버, DDLE22ABWRS1",
+      "price": "946,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlF1Wc00i"
     },
     "aircon-wall": {
       "label": "벽걸이 에어컨 1등급 보기",
       "keyword": "벽걸이에어컨 1등급",
-      "partnerUrl": ""
+      "product": "최신형 캐리어 인버터 1등급 벽걸이에어컨 6평형 실외기포함 설치비별도 수도권설치, 1. 1등급 6평, 일반배관형",
+      "price": "440,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlHaDnF3k"
     },
     "aircon-stand": {
       "label": "스탠드 에어컨 1등급 보기",
       "keyword": "스탠드에어컨 1등급",
-      "partnerUrl": ""
+      "product": "LG 1등급 뷰I(3) 26년신형 인버터 스탠드에어컨 18평 FQ18GV3EE1, 일반배관형",
+      "price": "1,200,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlJWICkMK"
     },
     "dehumidifier": {
       "label": "제습기 1등급 보기",
       "keyword": "제습기 1등급",
-      "partnerUrl": ""
+      "product": "캐리어 제습기 16L 1등급, CDHC-160AYLLOYH",
+      "price": "248,980원",
+      "partnerUrl": "https://link.coupang.com/a/jqlLjdqoge"
     },
     "airpurifier": {
       "label": "공기청정기 1등급 보기",
       "keyword": "공기청정기 1등급",
-      "partnerUrl": ""
+      "product": "쿠쿠 인스퓨어 1등급 공기청정기 브릭2 36.3㎡, 어스 그레이지, AC-LNL112OFEG",
+      "price": "192,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlMaBA32W"
     },
     "dryer": {
       "label": "히트펌프 건조기 보기",
       "keyword": "히트펌프 건조기",
-      "partnerUrl": ""
+      "product": "LG전자 듀얼 인버터 히트펌프 트롬 건조기 10kg 방문설치, RH10WTA, 화이트",
+      "price": "851,740원",
+      "partnerUrl": "https://link.coupang.com/a/jqlMXjPjBQ"
     },
     "washer": {
       "label": "드럼세탁기 1등급 보기",
       "keyword": "드럼세탁기 1등급",
-      "partnerUrl": ""
+      "product": "삼성전자 그랑데 드럼 세탁기 21KG 1등급 방문설치, 화이트, WF21T6000KW_WT",
+      "price": "849,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlN7y6DG8"
     },
     "tv": {
       "label": "TV 1등급 보기",
       "keyword": "TV 1등급",
-      "partnerUrl": ""
+      "product": "위드라이프 55인치 4K UHD TV 대기업정품패널 1등급 고화질티비, WN551UHD4K, 방문설치, 스탠드형, 139cm/55인치",
+      "price": "399,000원",
+      "partnerUrl": "https://link.coupang.com/a/jqlO6yd5Rk"
     },
     "ricecooker": {
       "label": "전기밥솥 보기",
       "keyword": "전기밥솥",
-      "partnerUrl": ""
+      "product": "쿠쿠 전기보온밥솥 6인용, 혼합색상, CR-0671V",
+      "price": "45,460원",
+      "partnerUrl": "https://link.coupang.com/a/jqlQAueNgq"
     },
     "heater": {
       "label": "온풍기 보기",
       "keyword": "온풍기",
-      "partnerUrl": ""
+      "product": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+      "price": "39,990원",
+      "partnerUrl": "https://link.coupang.com/a/jqlRKWAD4m"
     }
   }
 }
