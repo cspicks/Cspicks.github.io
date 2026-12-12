@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-12",
+    "howto": "쿠팡파트너스에서 상품 링크(link.coupang.com/a/...)를 만들어 partnerUrl에 붙여넣으면 코드 수정 없이 반영됩니다.",
+    "partnerTag": "",
+    "notice": "이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다."
+  },
+  "items": {
+    "refrigerator": {
+      "label": "냉장고 1등급 최저가 보기",
+      "keyword": "냉장고 1등급",
+      "partnerUrl": ""
+    },
+    "kimchi": {
+      "label": "김치냉장고 1등급 보기",
+      "keyword": "김치냉장고 1등급",
+      "partnerUrl": ""
+    },
+    "aircon-wall": {
+      "label": "벽걸이 에어컨 1등급 보기",
+      "keyword": "벽걸이에어컨 1등급",
+      "partnerUrl": ""
+    },
+    "aircon-stand": {
+      "label": "스탠드 에어컨 1등급 보기",
+      "keyword": "스탠드에어컨 1등급",
+      "partnerUrl": ""
+    },
+    "dehumidifier": {
+      "label": "제습기 1등급 보기",
+      "keyword": "제습기 1등급",
+      "partnerUrl": ""
+    },
+    "airpurifier": {
+      "label": "공기청정기 1등급 보기",
+      "keyword": "공기청정기 1등급",
+      "partnerUrl": ""
+    },
+    "dryer": {
+      "label": "히트펌프 건조기 보기",
+      "keyword": "히트펌프 건조기",
+      "partnerUrl": ""
+    },
+    "washer": {
+      "label": "드럼세탁기 1등급 보기",
+      "keyword": "드럼세탁기 1등급",
+      "partnerUrl": ""
+    },
+    "tv": {
+      "label": "TV 1등급 보기",
+      "keyword": "TV 1등급",
+      "partnerUrl": ""
+    },
+    "ricecooker": {
+      "label": "전기밥솥 보기",
+      "keyword": "전기밥솥",
+      "partnerUrl": ""
+    },
+    "heater": {
+      "label": "온풍기 보기",
+      "keyword": "온풍기",
+      "partnerUrl": ""
+    }
+  }
+}

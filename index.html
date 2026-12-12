@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전기요금 계산기 · 가전 1등급 효율 비교 | 전기요금 계산소</title>
+<meta name="description" content="월 사용량과 가전만 넣으면 한전 주택용 누진제 청구액과 1등급 vs 3등급 전기요금 차이를 바로 계산합니다. 2026년 4분기 요금표, 복지할인 반영.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://cspicks.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="전기요금 계산소">
+<meta property="og:title" content="전기요금 계산기 · 가전 1등급 효율 비교 | 전기요금 계산소">
+<meta property="og:description" content="월 사용량과 가전만 넣으면 한전 주택용 누진제 청구액과 1등급 vs 3등급 전기요금 차이를 바로 계산합니다. 2026년 4분기 요금표, 복지할인 반영.">
+<meta property="og:url" content="https://cspicks.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "계산한 금액과 실제 고지서가 왜 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "검침일이 월초가 아니면 한 달 사용량이 두 고지서에 나뉘어 잡히고, TV수신료(2,500원)나 연체료, 자동이체 할인, 필수사용량 보장공제가 붙습니다. 아파트가 단지 전체로 고압 계약을 맺었다면 관리비에 세대 평균으로 나뉘어 들어갑니다. 여기 계산은 그런 항목을 빼고 주택용 요금표만 적용한 값입니다."}}, {"@type": "Question", "name": "저압과 고압, 우리 집은 어느 쪽인가요?", "acceptedAnswer": {"@type": "Answer", "text": "단독주택·빌라·다세대는 대부분 저압입니다. 아파트는 단지가 한전과 고압으로 계약하고 관리사무소가 세대별로 나누는 경우가 많습니다. 고지서의 계약종별 칸이나 관리비 명세서를 보면 확인됩니다. 같은 사용량이면 고압이 5~15% 정도 쌉니다."}}, {"@type": "Question", "name": "여름에는 왜 요금이 덜 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "7월 1일~8월 31일은 1단계가 300kWh, 2단계가 450kWh로 넓어집니다. 단가는 그대로인데 낮은 단계에 머무는 양이 늘어나는 구조입니다. 대신 1,000kWh를 넘으면 초과분에 저압 736.2원/kWh의 슈퍼유저 요금이 붙습니다."}}, {"@type": "Question", "name": "대가족·출산가구 할인은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "자녀 3인 이상, 5인 이상 대가족, 출생 3년 미만 영아가 있는 출산가구는 전기요금계의 30%를 월 16,000원 한도로 할인받습니다. 자격이 있어도 한전에 신청해야 적용됩니다."}}, {"@type": "Question", "name": "1등급 제품이 항상 유리한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 효율등급은 같은 용량 안에서의 상대 평가라서, 큰 1등급 냉장고가 작은 3등급보다 전기를 더 쓰는 경우가 있습니다. 같은 용량끼리 라벨의 월간소비전력량(kWh)을 비교하고, 가격 차이를 연간 절감액으로 나눠 본전 기간을 확인하는 편이 정확합니다."}}, {"@type": "Question", "name": "요금표는 언제 기준인가요?", "acceptedAnswer": {"@type": "Answer", "text": "기본요금과 전력량요금은 2023년 11월 9일 시행 단가(2024년 4월 이후 동결)이고, 기후환경요금 9원/kWh, 연료비조정요금 2026년 4분기 +5원/kWh, 전력산업기반기금 2.7%(2025년 7월부터), 부가가치세 10%를 적용했습니다. 연료비조정단가는 분기마다 바뀝니다."}}, {"@type": "Question", "name": "에어컨 제습 모드가 냉방보다 전기를 덜 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "무조건 그렇지는 않습니다. 제습 모드도 실외기를 돌려 공기를 차갑게 만들고 물을 빼는 방식이라 압축기가 계속 움직입니다. 온도는 높지 않은데 습할 때는 제습이, 더울 때는 26도 냉방이 낫습니다. 기종별 차이가 커서 같은 시간으로 직접 비교해 보는 것이 가장 정확합니다."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "주택용 전기요금 누진제 계산기", "url": "https://cspicks.github.io/", "applicationCategory": "UtilityApplication", "operatingSystem": "All", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "한국전력 주택용 저압·고압 요금표로 월 사용량, 계절, 복지할인을 반영해 청구액을 계산합니다."}</script>
+<!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
+<meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 9.8h-6.4L13 2Z"/></svg>
+      </span>
+      <span>전기요금 계산소<span class="brand-sub">가전 효율 · 누진제 계산</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html#calculator" aria-current="page">계산기</a>
+      <a href="index.html#compare">가전 비교</a>
+      <a href="index.html#rates">요금표</a>
+      <a href="index.html#guides">가이드</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">2026년 4분기 요금표 반영 · 설치 없이 바로 계산</span>
+    <h1>1등급 가전이 진짜 이득인지,<br>우리 집 전기요금으로 따져봅니다</h1>
+    <p class="hero-lead">
+      월 사용량을 넣으면 기본요금·구간별 전력량요금·기후환경요금·연료비조정요금에 부가세와 전력산업기반기금까지
+      붙은 청구액이 나옵니다. 사려는 가전의 소비전력을 넣으면 누진 구간까지 반영한 ‘한 달 추가 요금’과
+      ‘1등급으로 바꿨을 때 연간 차액’을 같이 보여 줍니다.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="#calculator">전기요금 계산하기</a>
+      <a class="btn btn-ghost" href="#compare">가전별 1등급 차이 보기</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><b>910 · 1,600 · 7,300원</b><span>누진 3단계 기본요금</span></div>
+      <div class="hero-stat"><b>120 · 214.6 · 307.3원</b><span>kWh당 전력량요금</span></div>
+      <div class="hero-stat"><b>+5원 / 9원</b><span>연료비조정 · 기후환경</span></div>
+      <div class="hero-stat"><b>10% · 2.7%</b><span>부가세 · 전력산업기반기금</span></div>
+    </div>
+  </div>
+</section>
+<div class="ad-slot ad-slot--leaderboard" role="complementary" aria-label="광고 영역 (상단 배너)">
+      <!-- AdSense 광고 단위를 이 컨테이너 안에 붙여 넣으세요. (반응형, 고정 높이 예약으로 레이아웃 흔들림 방지) -->
+      <span>광고 영역 (상단 배너)</span>
+    </div>
+
+
+<section id="calculator" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">01 · 전기요금 계산기</span>
+      <h2>이번 달 우리 집 전기요금</h2>
+      <p>고지서에 찍힌 사용량을 그대로 넣으면 됩니다. 계절과 계약종별을 고르면 누진 구간과 슈퍼유저 요금까지 반영해 10원 단위로 계산합니다.</p>
+    </div>
+
+    <div class="calc-grid">
+      <form class="card card-pad" id="bill-form" novalidate>
+        <fieldset>
+          <legend>사용 시기</legend>
+          <div class="segmented">
+            <label><input type="radio" name="season" id="season-other" value="other" checked><span>기타계절<em class="sub">1~6 · 9~12월</em></span></label>
+            <label><input type="radio" name="season" id="season-summer" value="summer"><span>하계<em class="sub">7~8월</em></span></label>
+            <label><input type="radio" name="season" id="season-winter" value="winter"><span>동계<em class="sub">12~2월</em></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>계약 종별</legend>
+          <div class="segmented">
+            <label><input type="radio" name="voltage" value="low" checked><span>저압<em class="sub">단독·빌라</em></span></label>
+            <label><input type="radio" name="voltage" value="high"><span>고압<em class="sub">아파트 단지</em></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <label class="field-label" for="usage">월 사용량 (kWh)</label>
+          <div class="usage-row">
+            <input type="number" id="usage" value="350" min="0" max="3000" step="1" inputmode="numeric" aria-describedby="usage-help">
+            <span class="unit">kWh</span>
+          </div>
+          <div class="usage-quick" aria-label="자주 쓰는 사용량">
+            <button type="button" class="chip" data-kwh="150">150</button>
+            <button type="button" class="chip" data-kwh="250">250</button>
+            <button type="button" class="chip" data-kwh="350">350</button>
+            <button type="button" class="chip" data-kwh="450">450</button>
+            <button type="button" class="chip" data-kwh="600">600</button>
+          </div>
+          <input type="range" id="usage-range" min="0" max="1000" step="5" value="350" aria-label="월 사용량 슬라이더">
+          <p class="field-help" id="usage-help">슬라이더는 1,000kWh까지, 직접 입력은 3,000kWh까지 됩니다.</p>
+        </fieldset>
+
+        <fieldset>
+          <label class="field-label" for="discount">복지할인</label>
+          <div class="select-wrap">
+            <select id="discount">
+              <option value="none">해당 없음</option>
+              <option value="family3">3자녀 이상 가구 (30%)</option>
+              <option value="bigfamily">대가족 5인 이상 (30%)</option>
+              <option value="birth">출산가구 · 영아 3년 미만 (30%)</option>
+              <option value="basic_livelihood">기초생활수급 (생계·의료)</option>
+              <option value="basic_housing">기초생활수급 (주거·교육)</option>
+              <option value="near_poor">차상위계층</option>
+              <option value="disabled">장애인·국가유공자</option>
+            </select>
+          </div>
+          <p class="field-help" id="discount-help">복지할인을 받지 않는 일반 가구입니다.</p>
+        </fieldset>
+      </form>
+
+      <div class="card card-pad result-card" aria-live="polite" aria-atomic="true">
+        <div class="result-total">
+          <div class="label">예상 청구금액 (부가세·기금 포함)</div>
+          <div class="amount"><span id="result-total">70,640</span><small>원</small></div>
+          <div class="result-meta">
+            <span class="tier-pill t2" id="result-tier">2단계</span>
+            <span id="result-unit">1kWh당 202원</span>
+            <span id="result-season">기타계절 (1~6월·9~11월)</span>
+          </div>
+        </div>
+
+        <dl class="bill-rows" id="bill-rows">
+          <div class="bill-row"><dt>기본요금<span class="note">2단계 · 1개월</span></dt><dd>1,600원</dd></div>
+          <div class="bill-row"><dt>1단계 전력량요금<span class="note">200kWh × 120.0원</span></dt><dd>24,000원</dd></div>
+          <div class="bill-row"><dt>2단계 전력량요금<span class="note">150kWh × 214.6원</span></dt><dd>32,190원</dd></div>
+          <div class="bill-row"><dt>기후환경요금<span class="note">350kWh × 9.0원</span></dt><dd>3,150원</dd></div>
+          <div class="bill-row"><dt>연료비조정요금<span class="note">350kWh × 5.0원</span></dt><dd>1,750원</dd></div>
+          <div class="bill-row is-sum"><dt>전기요금계</dt><dd>62,690원</dd></div>
+          <div class="bill-row is-tax"><dt>부가가치세<span class="note">10%</span></dt><dd>6,269원</dd></div>
+          <div class="bill-row is-tax"><dt>전력산업기반기금<span class="note">2.7% · 10원 미만 절사</span></dt><dd>1,690원</dd></div>
+          <div class="bill-row is-sum"><dt>청구금액</dt><dd>70,640원</dd></div>
+        </dl>
+
+        <p class="tier-hint" id="tier-hint">지금 350kWh입니다. 400kWh까지 50kWh 남았습니다. 1kWh만 넘겨도 기본요금이 5,700원 올라 청구액이 약 6,780원 늘어납니다.</p>
+
+        <div class="mini-compare">
+          <div><span id="cmp-high-label">고압(아파트)이면</span><b id="cmp-high">60,010원</b></div>
+          <div><span id="cmp-summer-label">하계 (7~8월)이면</span><b id="cmp-summer">59,980원</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="pick-grid follow-picks">
+      <a class="btn btn-affiliate" data-affiliate="refrigerator">냉장고 1등급 최저가</a>
+      <a class="btn btn-affiliate" data-affiliate="aircon-wall">벽걸이 에어컨 1등급</a>
+      <a class="btn btn-affiliate" data-affiliate="dryer">히트펌프 건조기</a>
+    </div>
+    <p class="table-note">복지할인은 전기요금계에서 차감한 뒤 부가세와 기금을 매깁니다. 검침일·TV수신료·연체료·자동이체 할인은 반영하지 않습니다. 가격·재고는 링크에서 확인하세요(쿠팡파트너스 수수료를 받을 수 있습니다).</p>
+  </div>
+</section>
+
+
+<section id="simulator" class="section section-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">02 · 가전 추가 요금</span>
+      <h2>하나 더 쓰면, 한 달에 얼마가 오를까</h2>
+      <p>에어컨을 하루 몇 시간 트는지, 건조기를 매일 돌리는지 넣어 보세요. 위에서 정한 우리 집 사용량에 얹어서 누진 구간이 바뀌는 것까지 계산합니다.</p>
+    </div>
+
+    <div class="sim-grid">
+      <div class="card card-pad">
+        <fieldset>
+          <label class="field-label" for="sim-appliance">가전제품</label>
+          <div class="select-wrap"><select id="sim-appliance"></select></div>
+          <p class="field-help" id="sim-pattern">보정유효내용적 400L · 24시간 가동</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>효율 등급</legend>
+          <div class="segmented">
+            <label><input type="radio" name="sim-grade" value="1"><span>1등급</span></label>
+            <label><input type="radio" name="sim-grade" value="3" checked><span>3등급</span></label>
+            <label><input type="radio" name="sim-grade" value="5"><span>5등급</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field-grid">
+          <div>
+            <label class="field-label" for="sim-watts">소비전력 (W)</label>
+            <input class="input-text" type="number" id="sim-watts" value="44" min="1" max="5000" step="1" inputmode="numeric">
+          </div>
+          <div>
+            <label class="field-label" for="sim-hours">하루 사용시간</label>
+            <input class="input-text" type="number" id="sim-hours" value="24" min="0" max="24" step="0.5" inputmode="decimal">
+          </div>
+        </div>
+        <input type="range" id="sim-hours-range" min="0" max="24" step="0.5" value="24" aria-label="하루 사용시간 슬라이더">
+        <p class="field-help" id="sim-metric">월간소비전력량(Wh) ÷ 보정유효내용적(L) · 1등급 R≤65 · 3등급 90&lt;R≤170 · 5등급 250&lt;R≤380</p>
+        <p class="field-help">계산 조건은 위 계산기의 사용량·계절·계약종별·할인을 그대로 씁니다.</p>
+      </div>
+
+      <div class="card card-pad">
+        <div class="sim-results">
+          <div class="sim-stat"><span class="k">월 추가 사용량</span><span class="v" id="sim-kwh">31.7 kWh</span></div>
+          <div class="sim-stat"><span class="k">월 추가 전기요금</span><span class="v" id="sim-added">+8,170원</span></div>
+          <div class="sim-stat highlight"><span class="k">1등급으로 바꾸면 (월)</span><span class="v" id="sim-save-month">2,600원</span></div>
+          <div class="sim-stat highlight"><span class="k">연간 절약 (12개월)</span><span class="v" id="sim-save-year">31,200원</span></div>
+          <div class="sim-stat warn"><span class="k">누진</span><span class="v" id="sim-tier">2단계 → 2단계</span></div>
+        </div>
+        <p class="field-help mt-2" id="sim-compare">1등급(30W)이면 월 21.6kWh · +5,570원, 연간 12개월 기준으로 31,200원 차이입니다.</p>
+        <p class="field-help" id="sim-basis">계산 조건: 월 350kWh · 주택용 저압 · 기타계절 (1~6월·9~11월)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="compare" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">03 · 가전별 비교</span>
+      <h2>같은 사용 습관, 등급만 바꾸면</h2>
+      <p>월 350kWh를 쓰는 저압 가구에 각 가전을 추가로 쓸 때, 등급별 월 소비전력량과 1등급 대비 차액입니다. 24시간 켜 두는 가전은 12개월, 계절 가전은 실제 사용 개월로 계산했습니다.</p>
+    </div>
+    <div class="ad-slot ad-slot--rectangle" role="complementary" aria-label="광고 영역 (본문 중간)">
+      <!-- AdSense 광고 단위를 이 컨테이너 안에 붙여 넣으세요. (반응형, 고정 높이 예약으로 레이아웃 흔들림 방지) -->
+      <span>광고 영역 (본문 중간)</span>
+    </div>
+    <div class="appliance-grid">
+      <article class="appliance-card" id="card-refrigerator">
+        <header>
+          <h3>냉장고</h3>
+          <p class="pattern">보정유효내용적 400L · 24시간 가동</p>
+        </header>
+        <div class="grade-bars" aria-label="냉장고 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:52%"></span></span><span class="kwh">21.6kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:76%"></span></span><span class="kwh">31.7kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">41.8kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>2,600원</b> 차이 · 연 31,200원</p>
+        <p class="more"><a href="guide/refrigerator.html">냉장고 등급·교체 판단 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="refrigerator" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-kimchi">
+        <header>
+          <h3>김치냉장고</h3>
+          <p class="pattern">보정유효내용적 300L · 24시간 가동</p>
+        </header>
+        <div class="grade-bars" aria-label="김치냉장고 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:53%"></span></span><span class="kwh">13kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:76%"></span></span><span class="kwh">18.7kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">24.5kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>1,470원</b> 차이 · 연 17,640원</p>
+        <p class="more"><a href="guide/refrigerator.html">김치냉장고 사용 습관 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="kimchi" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-aircon-wall">
+        <header>
+          <h3>에어컨 (벽걸이)</h3>
+          <p class="pattern">냉방능력 2.3kW · 하루 4시간 · 7~8월</p>
+        </header>
+        <div class="grade-bars" aria-label="에어컨 (벽걸이) 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:70%"></span></span><span class="kwh">66kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:84%"></span></span><span class="kwh">79.2kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">94.8kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>3,400원</b> 차이 · 2개월 6,800원</p>
+        <p class="more"><a href="guide/aircon.html">26도·인버터 운전법 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="aircon-wall" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-aircon-stand">
+        <header>
+          <h3>에어컨 (스탠드)</h3>
+          <p class="pattern">냉방능력 6.3kW · 하루 4시간 · 7~8월</p>
+        </header>
+        <div class="grade-bars" aria-label="에어컨 (스탠드) 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:70%"></span></span><span class="kwh">156kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:83%"></span></span><span class="kwh">187.2kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">224.4kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>11,290원</b> 차이 · 2개월 22,580원</p>
+        <p class="more"><a href="guide/aircon.html">거실 에어컨 요금 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="aircon-stand" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-dehumidifier">
+        <header>
+          <h3>제습기</h3>
+          <p class="pattern">1일 제습량 16L · 하루 6시간 · 6~8월</p>
+        </header>
+        <div class="grade-bars" aria-label="제습기 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:66%"></span></span><span class="kwh">41.4kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:83%"></span></span><span class="kwh">52.2kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">63kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>2,770원</b> 차이 · 3개월 8,310원</p>
+        <p class="more"><a href="guide/dehumidifier-airpurifier.html">제습기 등급 읽기 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="dehumidifier" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-airpurifier">
+        <header>
+          <h3>공기청정기</h3>
+          <p class="pattern">표준사용면적 60㎡ · 24시간 가동</p>
+        </header>
+        <div class="grade-bars" aria-label="공기청정기 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:38%"></span></span><span class="kwh">18.7kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:66%"></span></span><span class="kwh">32.4kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">49kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>3,530원</b> 차이 · 연 42,360원</p>
+        <p class="more"><a href="guide/dehumidifier-airpurifier.html">공기청정기 필터·요금 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="airpurifier" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-dryer">
+        <header>
+          <h3>의류건조기</h3>
+          <p class="pattern">표준건조용량 9kg 히트펌프 · 하루 1.5시간</p>
+        </header>
+        <div class="grade-bars" aria-label="의류건조기 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:59%"></span></span><span class="kwh">36kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:79%"></span></span><span class="kwh">48.6kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">61.2kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>3,240원</b> 차이 · 연 38,880원</p>
+        <p class="more"><a href="guide/dryer-washer.html">건조기 1회 요금 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="dryer" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-washer">
+        <header>
+          <h3>세탁기 (드럼)</h3>
+          <p class="pattern">표준세탁용량 9kg · 하루 1시간</p>
+        </header>
+        <div class="grade-bars" aria-label="세탁기 (드럼) 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:66%"></span></span><span class="kwh">13.5kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:79%"></span></span><span class="kwh">16.2kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">20.4kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>700원</b> 차이 · 연 8,400원</p>
+        <p class="more"><a href="guide/dryer-washer.html">세탁기 누진 영향 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="washer" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+      <article class="appliance-card" id="card-tv">
+        <header>
+          <h3>TV (55형)</h3>
+          <p class="pattern">55인치 · 하루 5시간</p>
+        </header>
+        <div class="grade-bars" aria-label="TV (55형) 등급별 월 소비전력량">
+        <div class="grade-bar g1"><span class="g">1등급</span><span class="track"><span class="fill" style="width:74%"></span></span><span class="kwh">15kWh</span></div>
+        <div class="grade-bar g3"><span class="g">3등급</span><span class="track"><span class="fill" style="width:85%"></span></span><span class="kwh">17.2kWh</span></div>
+        <div class="grade-bar g5"><span class="g">5등급</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="kwh">20.2kWh</span></div>
+        </div>
+        <p class="saving-line">1등급 vs 3등급 <b>560원</b> 차이 · 연 6,720원</p>
+        <p class="more"><a href="guide/energy-labels.html">TV·대기전력 →</a></p>
+        <a class="btn btn-affiliate" data-affiliate="tv" data-affiliate-label href="#">1등급 최저가 보기</a>
+      </article>
+    </div>
+    <p class="table-note">등급별 소비전력은 한국에너지공단 효율등급 기준과 대표 용량·사용 패턴으로 계산한 추정값입니다. 사려는 제품 라벨의 월간소비전력량을 시뮬레이터에 직접 넣으면 더 정확합니다.</p>
+  </div>
+</section>
+
+
+<section id="rates" class="section section-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">04 · 사용량별 요금표</span>
+      <h2>내 사용량이 어디쯤인지 바로 보기</h2>
+      <p>주택용 저압 기준, 부가세와 기금까지 포함한 청구액입니다. 200·400kWh(하계 300·450kWh) 경계에서 기본요금이 한 단계 올라 금액이 크게 뜁니다.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>2026년 4분기 기준 · 주택용 전력 청구금액 (원)</caption>
+        <thead>
+          <tr><th scope="col">월 사용량</th><th scope="col">기타계절 (저압)</th><th scope="col">하계 7~8월</th><th scope="col">동계 12~2월</th><th scope="col">고압 (기타계절)</th></tr>
+        </thead>
+        <tbody>
+<tr><td>50kWh</td><td>8,570</td><td>8,570</td><td>8,570</td><td>7,520</td></tr>
+<tr><td>100kWh</td><td>16,120</td><td>16,120</td><td>16,120</td><td>14,230</td></tr>
+<tr><td>150kWh</td><td>23,670</td><td>23,670</td><td>23,670</td><td>20,930</td></tr>
+<tr style="background:#f2faf8"><td>200kWh</td><td>31,220</td><td>31,220</td><td>31,220</td><td>27,640</td></tr>
+<tr><td>250kWh</td><td>44,880</td><td>38,770</td><td>44,880</td><td>38,830</td></tr>
+<tr><td>300kWh</td><td>57,760</td><td>46,320</td><td>57,760</td><td>49,420</td></tr>
+<tr><td>350kWh</td><td>70,640</td><td>59,980</td><td>70,640</td><td>60,010</td></tr>
+<tr style="background:#f2faf8"><td>400kWh</td><td>83,530</td><td>72,860</td><td>83,530</td><td>70,610</td></tr>
+<tr style="background:#f2faf8"><td>450kWh</td><td>108,050</td><td>85,740</td><td>108,050</td><td>90,460</td></tr>
+<tr><td>500kWh</td><td>126,160</td><td>110,280</td><td>126,160</td><td>104,900</td></tr>
+<tr><td>600kWh</td><td>162,370</td><td>146,480</td><td>162,370</td><td>133,790</td></tr>
+<tr><td>700kWh</td><td>198,580</td><td>182,690</td><td>198,580</td><td>162,670</td></tr>
+<tr><td>800kWh</td><td>234,790</td><td>218,900</td><td>234,790</td><td>191,550</td></tr>
+<tr><td>900kWh</td><td>271,000</td><td>255,120</td><td>271,000</td><td>220,450</td></tr>
+<tr><td>1,000kWh</td><td>307,220</td><td>291,320</td><td>307,220</td><td>249,330</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">동계는 구간이 기타계절과 같고, 1,000kWh를 넘을 때만 슈퍼유저 요금(저압 736.2원/kWh)이 붙습니다.</p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">05 · 요금이 튀는 지점</span>
+      <h2>가전을 바꾸기 전에 확인할 것들</h2>
+      <p>전기요금은 등급보다 구간에서 갈립니다. 같은 1kWh라도 어느 단계에 얹히느냐에 따라 값이 2~3배 차이 납니다.</p>
+    </div>
+    <div class="principles">
+      <div class="principle">
+        <span class="num">1</span>
+        <h3>400kWh 경계 1kWh가 6,780원</h3>
+        <p>400kWh에서 401kWh로 넘으면 기본요금이 1,600원에서 7,300원으로 오르고, 넘은 1kWh에 307.3원이 붙습니다. 하계 450kWh 경계도 6,790원으로 비슷합니다. 검침일이 가까우면 건조기·오븐처럼 큰 가전을 며칠 미루는 것만으로 피할 수 있습니다.</p>
+      </div>
+      <div class="principle">
+        <span class="num">2</span>
+        <h3>에어컨 1℃에 한 달 3,340원</h3>
+        <p>설정온도를 1℃ 올리면 소비전력이 7% 안팎 줄어듭니다. 26도에서 27도로 올리고 선풍기를 같이 돌리면, 하루 8시간 기준 월 43,770원이던 추가 요금이 40,430원 수준으로 내려갑니다.</p>
+      </div>
+      <div class="principle">
+        <span class="num">3</span>
+        <h3>냉장고는 등급보다 kWh</h3>
+        <p>400L 1등급은 월 21.6kWh, 3등급은 31.7kWh로 차이가 10.1kWh입니다. 월 350kWh 집 기준으로 2,600원, 연 31,200원. 반면 700L 1등급은 500L대 3등급과 소비전력이 비슷해서, 등급만 보고 고르면 손해 볼 수 있습니다.</p>
+      </div>
+      <div class="principle">
+        <span class="num">4</span>
+        <h3>건조기 1회는 320원쯤</h3>
+        <p>히트펌프 건조기 1회가 1.2kWh 안팎, 히터식은 2.0~2.5kWh입니다. 하루 1회면 월 9,280원이지만, 평소 사용량이 400kWh에 가깝다면 1회 값이 갑자기 비싸집니다.</p>
+      </div>
+      <div class="principle">
+        <span class="num">5</span>
+        <h3>대기전력은 작지만 무료는 아님</h3>
+        <p>셋톱박스·공유기·모니터 대기전력은 합쳐 3~5W 수준으로 월 3kWh 안팎입니다. 금액은 작아도 3단계 구간이면 1kWh당 400원에 가까워지니, 오래 안 쓰는 기기는 멀티탭으로 끊는 편이 낫습니다.</p>
+      </div>
+      <div class="principle">
+        <span class="num">6</span>
+        <h3>순서를 바꾸면 10%는 줄어요</h3>
+        <p>전기요금은 합산 사용량으로 매기니, 같은 전기를 쓰더라도 3단계로 넘어가는 시점을 늦추면 전체 단가가 낮아집니다. 빨래·건조·식기세척기를 한날 몰아서 돌리는 대신 구간이 빈 날로 나누는 식입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="guides" class="section section-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">06 · 가이드</span>
+      <h2>품목별로 더 깊게</h2>
+      <p>라벨 읽는 법부터 교체 본전 계산, 실제 절약이 되는 사용 습관까지 품목별로 정리했습니다.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="guide-card" href="guide/refrigerator.html">
+        <strong>냉장고 · 김치냉장고</strong>
+        <span>400L 1등급 21.6kWh vs 3등급 31.7kWh. 용량별 중앙값과 교체 본전 기간.</span>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="guide-card" href="guide/aircon.html">
+        <strong>에어컨</strong>
+        <span>26도·하루 8시간이면 한 달 얼마인지, 인버터와 제습 모드의 진실.</span>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="guide-card" href="guide/dryer-washer.html">
+        <strong>건조기 · 세탁기</strong>
+        <span>1회 1.2kWh vs 2.5kWh, 400kWh 경계에서 요금이 튀는 사례.</span>
+        <span class="go">읽기 →</span>
+      </a>
+      <a class="guide-card" href="guide/dehumidifier-airpurifier.html">
+        <strong>제습기 · 공기청정기</strong>
+        <span>제습효율 L/kWh와 1㎡당 소비전력, 24시간 가동 비용.</span>
+        <span class="go">읽기 →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">07 · 자주 묻는 것</span>
+      <h2>계산하다 막히는 부분</h2>
+    </div>
+    <div class="ad-slot ad-slot--inline" role="complementary" aria-label="광고 영역 (FAQ 위)">
+      <!-- AdSense 광고 단위를 이 컨테이너 안에 붙여 넣으세요. (반응형, 고정 높이 예약으로 레이아웃 흔들림 방지) -->
+      <span>광고 영역 (FAQ 위)</span>
+    </div>
+    <div class="faq">
+<details><summary>계산한 금액과 실제 고지서가 왜 다른가요?</summary><div><p>검침일이 월초가 아니면 한 달 사용량이 두 고지서에 나뉘어 잡히고, TV수신료(2,500원)나 연체료, 자동이체 할인, 필수사용량 보장공제가 붙습니다. 아파트가 단지 전체로 고압 계약을 맺었다면 관리비에 세대 평균으로 나뉘어 들어갑니다. 여기 계산은 그런 항목을 빼고 주택용 요금표만 적용한 값입니다.</p></div></details>
+<details><summary>저압과 고압, 우리 집은 어느 쪽인가요?</summary><div><p>단독주택·빌라·다세대는 대부분 저압입니다. 아파트는 단지가 한전과 고압으로 계약하고 관리사무소가 세대별로 나누는 경우가 많습니다. 고지서의 계약종별 칸이나 관리비 명세서를 보면 확인됩니다. 같은 사용량이면 고압이 5~15% 정도 쌉니다.</p></div></details>
+<details><summary>여름에는 왜 요금이 덜 나오나요?</summary><div><p>7월 1일~8월 31일은 1단계가 300kWh, 2단계가 450kWh로 넓어집니다. 단가는 그대로인데 낮은 단계에 머무는 양이 늘어나는 구조입니다. 대신 1,000kWh를 넘으면 초과분에 저압 736.2원/kWh의 슈퍼유저 요금이 붙습니다.</p></div></details>
+<details><summary>대가족·출산가구 할인은 얼마인가요?</summary><div><p>자녀 3인 이상, 5인 이상 대가족, 출생 3년 미만 영아가 있는 출산가구는 전기요금계의 30%를 월 16,000원 한도로 할인받습니다. 자격이 있어도 한전에 신청해야 적용됩니다.</p></div></details>
+<details><summary>1등급 제품이 항상 유리한가요?</summary><div><p>아닙니다. 효율등급은 같은 용량 안에서의 상대 평가라서, 큰 1등급 냉장고가 작은 3등급보다 전기를 더 쓰는 경우가 있습니다. 같은 용량끼리 라벨의 월간소비전력량(kWh)을 비교하고, 가격 차이를 연간 절감액으로 나눠 본전 기간을 확인하는 편이 정확합니다.</p></div></details>
+<details><summary>요금표는 언제 기준인가요?</summary><div><p>기본요금과 전력량요금은 2023년 11월 9일 시행 단가(2024년 4월 이후 동결)이고, 기후환경요금 9원/kWh, 연료비조정요금 2026년 4분기 +5원/kWh, 전력산업기반기금 2.7%(2025년 7월부터), 부가가치세 10%를 적용했습니다. 연료비조정단가는 분기마다 바뀝니다.</p></div></details>
+<details><summary>에어컨 제습 모드가 냉방보다 전기를 덜 쓰나요?</summary><div><p>무조건 그렇지는 않습니다. 제습 모드도 실외기를 돌려 공기를 차갑게 만들고 물을 빼는 방식이라 압축기가 계속 움직입니다. 온도는 높지 않은데 습할 때는 제습이, 더울 때는 26도 냉방이 낫습니다. 기종별 차이가 커서 같은 시간으로 직접 비교해 보는 것이 가장 정확합니다.</p></div></details>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">08 · 계산 기준</span>
+      <h2>숫자는 어디서 가져왔나</h2>
+    </div>
+    <div class="callout-note">
+      <p><strong>전기요금</strong>은 한국전력공사 전기공급약관 별표 1(주택용 전력)과 사이버지점 요금표를 따릅니다. 기본요금 910·1,600·7,300원, 전력량요금 120.0·214.6·307.3원(저압)은 2023년 11월 9일 시행 단가이고, 2024년 4월 이후 지금까지 같습니다. 여기에 기후환경요금 9원/kWh, 연료비조정요금 2026년 4분기 +5원/kWh, 부가가치세 10%, 전력산업기반기금 2.7%(2025년 7월부터)를 적용하고 10원 미만을 버립니다.</p>
+      <p><strong>가전 효율</strong>은 기후에너지환경부 고시 「효율관리기자재 운용규정」(제2026-137호) 별표 1의 소비효율등급부여기준과 한국에너지공단 효율등급 신고 제품 정보를 참고했습니다. 등급별 소비전력은 대표 용량·사용 패턴으로 계산한 추정값이라, 실제 제품 라벨과 다를 수 있습니다.</p>
+    </div>
+    <p class="mt-2"><a href="about.html">데이터 출처와 계산 방법 전체 보기 →</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>전기요금 계산소</h2>
+        <p class="footer-disclaimer">
+          한국전력공사 전기공급약관의 주택용 전력 요금표와 기후에너지환경부 고시(효율관리기자재 운용규정)를 근거로
+          누진제 전기요금과 가전 효율 차이를 계산합니다. 모든 계산은 이용자 브라우저에서만 이루어지고,
+          입력한 사용량은 어디에도 저장되지 않습니다.
+        </p>
+        <p class="footer-disclaimer">
+          이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.
+          계산 결과는 참고용이며 실제 청구액과 다를 수 있습니다.
+        </p>
+      </div>
+      <div>
+        <h2>가이드</h2>
+        <ul>
+          <li><a href="guide/refrigerator.html">냉장고 1등급 vs 3등급</a></li>
+          <li><a href="guide/aircon.html">에어컨 전기요금</a></li>
+          <li><a href="guide/dryer-washer.html">건조기·세탁기</a></li>
+          <li><a href="guide/dehumidifier-airpurifier.html">제습기·공기청정기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>사이트</h2>
+        <ul>
+          <li><a href="index.html#calculator">전기요금 계산기</a></li>
+          <li><a href="about.html">소개 · 데이터 출처</a></li>
+          <li><a href="privacy.html">개인정보처리방침</a></li>
+          <li><a href="terms.html">이용약관 · 면책</a></li>
+          <li><a href="sitemap.xml">사이트맵</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 전기요금 계산소. 계산 기준: 2026년 4분기 전기요금표.</span>
+      <span>요금·등급 기준은 고시 개정으로 바뀔 수 있습니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
