@@ -175,6 +175,22 @@
     </div>
   </div>
 </footer>
+<script src="../assets/js/affiliate.js" defer></script>
+<script defer>
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Affiliate === 'undefined') return;
+  fetch('../data/products.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (d && d.items) {
+        Object.keys(d.items).forEach(function (k) { Affiliate.PRODUCTS[k] = d.items[k]; });
+        if (d.meta && d.meta.partnerTag) Affiliate.CONFIG.partnerTag = d.meta.partnerTag;
+      }
+      Affiliate.apply();
+    })
+    .catch(function () { Affiliate.apply(); });
+});
+</script>
 </body>
 </html>
 
