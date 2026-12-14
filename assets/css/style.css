@@ -997,6 +997,24 @@ mark, .hl {
 .toc a { color: var(--ink-2); }
 .toc a:hover { color: var(--brand); }
 
+/* 목차 접이식 토글 — 넓은 화면에서는 기존 "목차" 라벨 그대로(JS: assets/js/toc.js) */
+.toc-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: default;
+}
+.toc-toggle-state { display: none; }
+
 .article-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1073,6 +1091,42 @@ mark, .hl {
   .toc { position: static; order: -1; }
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- 모바일 목차 접이식 (900px 이하 기본 접힘) ---------- */
+
+@media (max-width: 900px) {
+  .toc { padding: 12px 16px 14px; }
+  .toc h2 { margin-bottom: 0; }
+  .toc-toggle {
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 30px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--ink);
+  }
+  .toc-toggle-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+  .toc-toggle-arrow { display: inline-block; transition: transform 0.22s ease; }
+  .toc[data-collapsed="true"] .toc-toggle-arrow { transform: rotate(180deg); }
+  .toc-toggle:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 4px; }
+
+  .toc ol { transition: max-height 0.3s ease, opacity 0.22s ease, margin-top 0.3s ease; }
+  .toc[data-collapsed="true"] ol { max-height: 0; opacity: 0; margin-top: 0; overflow: hidden; }
+  .toc[data-collapsed="false"] ol { opacity: 1; margin-top: 10px; overflow: hidden; }
+
+  /* 목차 항목을 눌러 이동할 때는 애니메이션 없이 접어 스크롤 위치가 밀리지 않게 */
+  .toc.is-instant ol { transition: none; }
 }
 
 @media (max-width: 720px) {
