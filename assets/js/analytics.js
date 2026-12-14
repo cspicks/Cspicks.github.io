@@ -191,8 +191,6 @@
   }
 
   function onDocClick(event) {
-    var anchor = closest(event.target, 'a');
-
     // 1) 제휴 링크 클릭 (수익 1순위)
     var aff = closest(event.target, AFF_SELECTOR);
     if (aff) {
@@ -202,9 +200,23 @@
       }
     }
 
+    // 2) 계산기 프리셋(chip) 클릭 (수익 1순위) — 버튼이라 <a>가 아니다
+    var chip = closest(event.target, '[data-kwh]');
+    if (chip) {
+      var chipKwh = digits(chip.getAttribute('data-kwh'));
+      if (dedupe('chip:' + chipKwh)) {
+        var presetParams = calcContext();
+        presetParams.action_type = 'preset_click';
+        presetParams.kwh_value = chipKwh;
+        presetParams.preset_kwh = chipKwh;
+        send('calculator_use', presetParams);
+      }
+    }
+
+    var anchor = closest(event.target, 'a');
     if (!anchor) return;
 
-    // 2) 목차 클릭 (유익도)
+    // 3) 목차 클릭 (유익도)
     if (closest(anchor, '.toc')) {
       var href = anchor.getAttribute('href') || '';
       if (href.charAt(0) === '#') {
@@ -213,7 +225,7 @@
       return;
     }
 
-    // 3) 본문 하단 관련 글 클릭 (유익도)
+    // 4) 본문 하단 관련 글 클릭 (유익도)
     if (closest(anchor, '.related')) {
       var target = anchor.getAttribute('href') || '';
       var targetPath = target;
@@ -225,20 +237,6 @@
         from_path: pagePath(),
         link_text: (anchor.textContent || '').trim().slice(0, 60)
       });
-      return;
-    }
-
-    // 4) 계산기 프리셋(chip) 클릭 (수익 1순위)
-    var chip = closest(event.target, '.chip[data-kwh], [data-kwh]');
-    if (chip) {
-      var chipKwh = digits(chip.getAttribute('data-kwh'));
-      if (dedupe('chip:' + chipKwh)) {
-        var p = calcContext();
-        p.action_type = 'preset_click';
-        p.kwh_value = chipKwh;
-        p.preset_kwh = chipKwh;
-        send('calculator_use', p);
-      }
     }
   }
 
