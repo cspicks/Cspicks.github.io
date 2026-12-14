@@ -17,6 +17,8 @@
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "에너지효율 라벨, 어디까지 믿어도 될까", "description": "효율등급 라벨에서 실제 계산에 쓰는 값과 참고만 할 값, 등급이 용량을 보정한다는 의미, 라벨 사용 시간의 함정을 정리했습니다.", "inLanguage": "ko-KR", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "전기요금 계산소"}, "publisher": {"@type": "Organization", "name": "전기요금 계산소"}, "mainEntityOfPage": "https://cspicks.github.io/guide/energy-labels.html"}</script>
 <!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
@@ -60,7 +62,14 @@ gtag('config', 'G-9DDC4B0N15');
       <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../index.html#guides">가이드</a></li><li aria-current="page">효율등급 라벨 읽기</li></ol></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://cspicks.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://cspicks.github.io/index.html#guides"}, {"@type": "ListItem", "position": 3, "name": "효율등급 라벨 읽기"}]}</script>
       <h1>에너지효율 라벨, 어디까지 믿어도 될까</h1>
-      <p class="hero-lead">라벨의 1등급은 같은 용량 안에서의 상대 평가입니다. 실제 요금은 월간소비전력량과 우리 집 누진 단계가 결정합니다. 라벨에서 무엇을 쓰고 무엇을 버려야 하는지 정리했습니다.</p>
+      <p class="hero-lead">라벨의 1등급은 같은 용량 안에서의 상대 평가입니다. 실제 요금은 월간소비전력량과 우리 집 누진 단계가 결정합니다.</p>
+      <p class="qs-kicker">3초 요약 · 이 글의 핵심 숫자</p>
+      <div class="quick-stats">
+        <div class="quick-stat"><b>160원</b><span>라벨 연간비용을 매기는<br>1kWh 단가</span></div>
+        <div class="quick-stat"><b>120~307원</b><span>실제 주택용 저압<br>전력량요금</span></div>
+        <div class="quick-stat"><b>3·4.2배</b><span>공기청정기·제습기를<br>24시간 켤 때</span></div>
+        <div class="quick-stat"><b>3~5W</b><span>셋톱·공유기 등<br>대기전력 합계</span></div>
+      </div>
       <div class="article-meta">
         <span>기준: 2026년 4분기 전기요금표</span>
         <span>최종 수정: 2026-12-12</span>
@@ -73,7 +82,9 @@ gtag('config', 'G-9DDC4B0N15');
     <div class="article-layout">
       <div class="article">
 
-      <p>가전을 살 때 라벨의 1등급만 보고 고르면 절반은 맞고 절반은 틀립니다. 등급은 같은 용량·같은 기준 안에서의 상대 평가이고, 실제 요금은 라벨의 kWh 숫자와 우리 집 누진 단계가 결정합니다. 라벨에 적힌 항목을 하나씩 뜯어보겠습니다.</p>
+      <p>가전을 살 때 라벨의 1등급만 보고 고르면 절반은 맞고 절반은 틀립니다. 등급은 같은 용량·같은 기준 안에서의 상대 평가이고, 실제 요금은 라벨의 kWh 숫자와 우리 집 누진 단계가 결정합니다.</p>
+
+      <p>라벨에 적힌 항목을 하나씩 뜯어보겠습니다.</p>
 
       <div class="table-wrap">
         <table>
@@ -89,17 +100,35 @@ gtag('config', 'G-9DDC4B0N15');
         </table>
       </div>
 
+      <div class="callout">
+        <p><strong>라벨에서 살아남는 값은 두 개입니다.</strong> 월간소비전력량(kWh)과 1회 소비전력량(Wh).</p>
+        <ul>
+          <li>등급은 용량이 같을 때만 비교합니다.</li>
+          <li>연간 에너지비용은 1kWh 160원 기준이라 실제보다 낮게 보입니다.</li>
+          <li>정격소비전력(W)은 가장 세게 돌 때의 순간 전력이라 과대 계산됩니다.</li>
+        </ul>
+      </div>
+
       <h2 id="why">등급이 용량을 보정한다는 말</h2>
-      <p>냉장고 등급은 월간소비전력량을 보정유효내용적(L)으로 나눈 값(R)으로 매깁니다. 400L에서 26kWh를 쓰는 제품과 800L에서 52kWh를 쓰는 제품이 같은 R이 되어 같은 등급을 받습니다. 효율은 비슷하지만 전기요금은 두 배 차이입니다. 그래서 등급이 아니라 <strong>같은 용량 안에서의 kWh</strong>를 비교해야 합니다.</p>
+      <p>냉장고 등급은 월간소비전력량을 보정유효내용적(L)으로 나눈 값(R)으로 매깁니다. 400L에서 26kWh를 쓰는 제품과 800L에서 52kWh를 쓰는 제품이 같은 R이 되어 같은 등급을 받습니다.</p>
+      <p>효율은 비슷하지만 전기요금은 두 배 차이입니다. 그래서 등급이 아니라 <strong>같은 용량 안에서의 kWh</strong>를 비교해야 합니다.</p>
+
+      <div class="example-box">
+        <span class="ex-label">등급 보정의 실제</span>
+        <p>400L · 26kWh/월 → R이 같아 <strong>1등급</strong></p>
+        <p>800L · 52kWh/월 → 같은 <strong>1등급</strong>, 그러나 요금은 두 배</p>
+      </div>
 
       <h2 id="label-time">라벨의 사용 시간은 실제와 다릅니다</h2>
-      <p>공기청정기 라벨은 하루 8시간, 제습기는 월 171시간(하루 5.7시간) 기준입니다. 24시간 켜면 각각 3배, 4.2배가 됩니다. 냉장고만 24시간 기준입니다. 라벨 금액을 실제 요금으로 착각하면 안 되는 이유입니다.</p>
+      <p>공기청정기 라벨은 하루 8시간, 제습기는 월 171시간(하루 5.7시간) 기준입니다. 24시간 켜면 각각 3배, 4.2배가 됩니다.</p>
+      <p>냉장고만 24시간 기준입니다. 라벨 금액을 실제 요금으로 착각하면 안 되는 이유입니다.</p>
 
       <h2 id="standby">대기전력과 멀티탭</h2>
       <p>셋톱박스·공유기·모니터·충전기의 대기전력은 합쳐 3~5W 수준입니다. 월 3kWh 안팎으로 금액은 작지만, 3단계 구간에서는 1kWh당 400원에 가까워집니다. TV·PC처럼 오래 안 쓰는 기기는 멀티탭 스위치로 끊는 정도면 충분합니다.</p>
 
       <h2 id="refund">고효율 가전 환급, 매년 조건이 바뀝니다</h2>
-      <p>정부·지자체가 고효율 제품 구매 시 일부를 돌려주는 사업을 여는 해가 있습니다. 1등급 제품이 대상이고, 예산이 소진되면 조기 마감됩니다. 사업 여부와 신청 기간은 해마다 공식 공지로 확인해야 하고, 환급액이 크면 1등급 프리미엄의 본전 기간이 크게 짧아집니다.</p>
+      <p>정부·지자체가 고효율 제품 구매 시 일부를 돌려주는 사업을 여는 해가 있습니다. 1등급 제품이 대상이고, 예산이 소진되면 조기 마감됩니다.</p>
+      <p>사업 여부와 신청 기간은 해마다 공식 공지로 확인해야 하고, 환급액이 크면 1등급 프리미엄의 본전 기간이 크게 짧아집니다.</p>
 
       <h2 id="check">구매 전 체크 세 가지</h2>
       <ul>
@@ -108,8 +137,7 @@ gtag('config', 'G-9DDC4B0N15');
         <li><strong>가격 차이 ÷ 연간 절감액</strong>으로 본전 기간을 계산합니다. 10년 넘게 쓰는 가전이면 3~4년 본전이면 이득입니다.</li>
       </ul>
 
-      
-<section class="card card-pad mt-3" id="picks">
+      <section class="card card-pad mt-3" id="picks">
   <h2>그럼 지금 어떤 모델이 잘 나가나</h2>
   <p>TV·밥솥·온풍기처럼 등급 표시가 없거나 의미가 작은 제품은 사용 시간과 대기전력으로 판단하세요.</p>
   <div class="pick-grid">
@@ -119,7 +147,6 @@ gtag('config', 'G-9DDC4B0N15');
   </div>
   <p class="table-note">가격과 재고는 시점마다 달라집니다. 링크에서 라벨의 월간소비전력량(kWh)을 확인하고 고르세요. 이 사이트는 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.</p>
 </section>
-
 
       <h2>자주 묻는 것</h2>
       <div class="faq">

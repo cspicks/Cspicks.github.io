@@ -213,11 +213,63 @@ small { font-size: 0.8125rem; }
 .hero h1 { max-width: 20ch; margin-bottom: 14px; }
 
 .hero-lead {
-  font-size: clamp(1rem, 1.6vw, 1.12rem);
+  font-size: clamp(1.02rem, 1.6vw, 1.15rem);
   color: var(--ink-2);
-  max-width: 62ch;
+  max-width: 58ch;
+  line-height: 1.75;
+  letter-spacing: -0.012em;
   margin-bottom: 22px;
 }
+
+/* ---------- Quick stats (첫 화면 3초 훅 · 핵심 숫자 카드) ---------- */
+
+.qs-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--brand-dark);
+  margin: 0 0 8px;
+}
+
+.quick-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  max-width: 860px;
+  margin: 0 0 22px;
+}
+
+.quick-stat {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--brand);
+  border-radius: var(--radius);
+  padding: 13px 15px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.quick-stat > b,
+.quick-stat .qs-num {
+  display: block;
+  font-size: clamp(1.28rem, 2.4vw, 1.62rem);
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 1.18;
+  color: var(--brand-dark);
+  font-variant-numeric: tabular-nums;
+}
+.quick-stat > span,
+.quick-stat .qs-label {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  font-weight: 600;
+}
+.quick-stat.is-amber { border-top-color: var(--amber); }
+.quick-stat.is-amber > b,
+.quick-stat.is-amber .qs-num { color: var(--amber); }
 
 .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
 
@@ -813,22 +865,79 @@ td em { font-style: normal; color: var(--brand-dark); font-weight: 700; }
   gap: 36px;
   align-items: start;
 }
-.article { min-width: 0; }
+.article {
+  min-width: 0;
+  font-size: 16.5px;
+  line-height: 1.85;
+  letter-spacing: -0.015em;
+  color: var(--ink-2);
+}
 .article > * { max-width: 72ch; }
-.article h2 { margin-top: 2em; }
-.article h3 { margin-top: 1.6em; }
-.article img, .article .table-wrap, .article .callout { max-width: 100%; }
+.article p { margin: 0 0 1.35em; }
+.article p:last-child { margin-bottom: 0; }
+
+.article h2 {
+  position: relative;
+  margin-top: 2.6em;
+  margin-bottom: 0.85em;
+  padding-top: 1.2em;
+  padding-left: 14px;
+  border-top: 1px solid var(--line);
+  font-size: clamp(1.28rem, 2.4vw, 1.55rem);
+  line-height: 1.38;
+  letter-spacing: -0.025em;
+}
+.article h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.4em;
+  width: 4px;
+  height: 1.05em;
+  border-radius: 2px;
+  background: var(--brand);
+}
+
+.article h3 {
+  margin-top: 1.8em;
+  margin-bottom: 0.6em;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--brand-dark);
+  letter-spacing: -0.02em;
+}
+
+.article ul, .article ol { margin: 1em 0 1.4em; padding-left: 1.4em; }
+.article li { margin-bottom: 0.55em; line-height: 1.78; }
+.article li:last-child { margin-bottom: 0; }
+.article img, .article .table-wrap, .article .callout, .article .example-box { max-width: 100%; }
+.article .card h2,
+.article .related h2 {
+  margin-top: 0;
+  padding-top: 0;
+  padding-left: 0;
+  border-top: 0;
+}
+.article .card h2::before,
+.article .related h2::before { display: none; }
+.article .faq p { margin-bottom: 0; }
+.article .table-wrap { margin: 18px 0 10px; }
 
 .callout {
   background: var(--brand-soft);
   border: 1px solid var(--brand-line);
   border-radius: var(--radius);
   padding: 16px 18px;
-  margin: 20px 0;
-  font-size: 0.9rem;
+  margin: 22px 0;
+  font-size: 0.94rem;
+  line-height: 1.8;
 }
 .callout strong { color: var(--brand-dark); }
-.callout ol, .callout ul { margin-bottom: 0; }
+.callout > p { margin-bottom: 0.7em; }
+.callout > p:last-child { margin-bottom: 0; }
+.callout ol, .callout ul { margin: 0; padding-left: 1.25em; }
+.callout li { margin-bottom: 0.4em; line-height: 1.75; }
+.callout li:last-child { margin-bottom: 0; }
 
 .callout-note {
   background: #f8fafc;
@@ -836,8 +945,41 @@ td em { font-style: normal; color: var(--brand-dark); font-weight: 700; }
   border-radius: 0 var(--radius) var(--radius) 0;
   padding: 14px 18px;
   margin: 20px 0;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
+  line-height: 1.8;
   color: var(--ink-2);
+}
+
+/* 들여쓰기 계산 예시 / 핵심 정리 박스 */
+.example-box {
+  background: #f7fbfa;
+  border: 1px solid var(--brand-line);
+  border-left: 4px solid var(--brand);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 14px 18px;
+  margin: 22px 0;
+  font-size: 0.94rem;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+.example-box .ex-label {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--brand-dark);
+  margin-bottom: 4px;
+}
+.example-box p { margin: 0 0 0.55em; }
+.example-box p:last-child { margin-bottom: 0; }
+
+/* 인라인 형광펜 강조 */
+mark, .hl {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 58%, #cdeee2 58%);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 0 0.08em;
+  border-radius: 2px;
 }
 
 .toc {
@@ -935,6 +1077,13 @@ td em { font-style: normal; color: var(--brand-dark); font-weight: 700; }
 
 @media (max-width: 720px) {
   body { font-size: 15.5px; }
+  .article { font-size: 16px; line-height: 1.82; }
+  .article h2 { margin-top: 2.2em; padding-top: 1em; font-size: 1.22rem; }
+  .article h2::before { top: 1.18em; }
+  .article p { margin-bottom: 1.2em; }
+  .quick-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .quick-stat { padding: 11px 12px 12px; }
+  .quick-stat > b, .quick-stat .qs-num { font-size: 1.22rem; }
   .site-header .wrap { min-height: 58px; }
   .site-nav { gap: 0; }
   .site-nav a { padding: 8px 8px; font-size: 0.84rem; }

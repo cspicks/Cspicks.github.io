@@ -17,6 +17,8 @@
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "냉장고 1등급 vs 3등급, 400L 기준으로 계산해 봤습니다", "description": "400L 냉장고 1등급 21.6kWh와 3등급 31.7kWh의 월·연 전기요금 차이, 사용량별 절감액, 교체 본전 기간을 계산했습니다.", "inLanguage": "ko-KR", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "전기요금 계산소"}, "publisher": {"@type": "Organization", "name": "전기요금 계산소"}, "mainEntityOfPage": "https://cspicks.github.io/guide/refrigerator.html"}</script>
 <!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
@@ -60,7 +62,14 @@ gtag('config', 'G-9DDC4B0N15');
       <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../index.html#guides">가이드</a></li><li aria-current="page">냉장고 1등급 vs 3등급</li></ol></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://cspicks.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://cspicks.github.io/index.html#guides"}, {"@type": "ListItem", "position": 3, "name": "냉장고 1등급 vs 3등급"}]}</script>
       <h1>냉장고 1등급 vs 3등급, 400L 기준으로 계산해 봤습니다</h1>
-      <p class="hero-lead">월 350kWh 쓰는 집에서 400L 냉장고를 1등급과 3등급으로 놓고 보면 한 달 차이는 2,600원, 1년이면 31,200원입니다. 5등급과 비교하면 연 62,520원까지 벌어집니다. 숫자는 이렇게 나오는데, 문제는 등급이 용량을 보정한 상대값이라 그대로 믿으면 안 된다는 점입니다.</p>
+      <p class="hero-lead">월 350kWh 쓰는 집에서 400L 냉장고를 1등급과 3등급으로 놓고 보면 한 달 차이는 2,600원, 1년이면 31,200원입니다. 숫자는 이렇게 나오는데, 등급이 용량을 보정한 상대값이라 그대로 믿으면 안 됩니다.</p>
+      <p class="qs-kicker">3초 요약 · 이 글의 핵심 숫자</p>
+      <div class="quick-stats">
+        <div class="quick-stat"><b>2,600원</b><span>1등급 vs 3등급<br>한 달 차이</span></div>
+        <div class="quick-stat"><b>31,200원</b><span>같은 비교<br>1년 차이</span></div>
+        <div class="quick-stat is-amber"><b>62,520원</b><span>1등급 vs 5등급<br>1년 차이</span></div>
+        <div class="quick-stat"><b>10.1kWh</b><span>1등급↔3등급<br>월 사용량 차이</span></div>
+      </div>
       <div class="article-meta">
         <span>기준: 2026년 4분기 전기요금표</span>
         <span>최종 수정: 2026-12-12</span>
@@ -76,7 +85,12 @@ gtag('config', 'G-9DDC4B0N15');
       <p>냉장고는 24시간 켜 두는 가전이라 라벨의 <strong>월간소비전력량(kWh/월)</strong>이 곧 한 달 사용량입니다. 다른 가전처럼 사용 시간을 곱할 필요가 없어서 계산이 단순한 대신, 등급 숫자만 보고 고르면 엉뚱한 결과가 나옵니다.</p>
 
       <div class="callout">
-        <strong>숫자부터.</strong> 월 350kWh를 쓰는 저압 가구에서 400L 냉장고를 1등급(21.6kWh/월)과 3등급(31.7kWh/월)으로 바꿔 계산하면 청구액 차이는 월 2,600원, 1년 31,200원입니다. 5등급(41.8kWh/월)과 비교하면 월 5,210원, 연 62,520원까지 벌어집니다.
+        <p><strong>숫자부터.</strong> 월 350kWh를 쓰는 저압 가구에서 400L 냉장고를 1등급(21.6kWh/월)과 3등급(31.7kWh/월)으로 바꿔 계산하면 청구액 차이는 <strong>월 2,600원, 1년 31,200원</strong>입니다.</p>
+        <ul>
+          <li>5등급(41.8kWh/월)과 비교하면 월 5,210원, 연 62,520원까지 벌어집니다.</li>
+          <li>본전 기간은 가격 차이 ÷ 연간 절감액 — 20만 원 차이면 6.4년입니다.</li>
+          <li>큰 용량 1등급은 등급만 보고 고르면 전기요금이 그대로일 수 있습니다.</li>
+        </ul>
       </div>
 
       <div class="ad-slot ad-slot--inline" role="complementary" aria-label="광고 영역">
@@ -85,8 +99,11 @@ gtag('config', 'G-9DDC4B0N15');
     </div>
 
       <h2 id="label">라벨에서 볼 줄은 사실 두 개입니다</h2>
-      <p>에너지소비효율 라벨에는 등급, 월간소비전력량, 용량, 연간 에너지비용이 같이 적혀 있습니다. 이 중 실제로 쓸 숫자는 <strong>월간소비전력량</strong>과 <strong>용량</strong>입니다. 등급은 같은 용량 안에서 매긴 상대 평가라서, 400L 1등급과 700L 1등급을 나란히 놓고 비교할 수 없습니다.</p>
-      <p>실제로 한국에너지공단에 신고된 최근 모델들을 보면 이 차이가 확실합니다. 501~700L 1등급의 월간소비전력량 중앙값은 29.3kWh인데, 700L가 넘는 1등급은 41.0kWh입니다. 이는 501~700L 3등급(41.3kWh)과 거의 같은 전기를 쓰면서 등급만 1등급인 셈입니다. 반대로 300L 이하 소형에서는 4·5등급 중앙값이 1등급보다 낮게 나오는 경우도 있습니다.</p>
+      <p>에너지소비효율 라벨에는 등급, 월간소비전력량, 용량, 연간 에너지비용이 같이 적혀 있습니다. 이 중 실제로 쓸 숫자는 <strong>월간소비전력량</strong>과 <strong>용량</strong>입니다.</p>
+      <p>등급은 같은 용량 안에서 매긴 상대 평가라서, 400L 1등급과 700L 1등급을 나란히 놓고 비교할 수 없습니다.</p>
+      <p>실제로 한국에너지공단에 신고된 최근 모델들을 보면 이 차이가 확실합니다. 501~700L 1등급의 월간소비전력량 중앙값은 29.3kWh인데, 700L가 넘는 1등급은 41.0kWh입니다.</p>
+
+      <p>이는 501~700L 3등급(41.3kWh)과 거의 같은 전기를 쓰면서 등급만 1등급인 셈입니다. 반대로 300L 이하 소형에서는 4·5등급 중앙값이 1등급보다 낮게 나오는 경우도 있습니다.</p>
 
       <div class="table-wrap">
         <table>
@@ -114,7 +131,9 @@ gtag('config', 'G-9DDC4B0N15');
           </tbody>
         </table>
       </div>
-      <p>월 2,600원은 커피 한 잔 값입니다. 1년을 모으면 31,200원, 냉장고를 10년 쓰면 31만 원이 넘습니다. 반대로 말하면, 1등급 프리미엄이 31만 원을 넘는다면 전기요금만으로는 회수하기 어렵다는 뜻입니다.</p>
+      <p>월 2,600원은 커피 한 잔 값입니다. 1년을 모으면 31,200원, 냉장고를 10년 쓰면 31만 원이 넘습니다.</p>
+
+      <p>반대로 말하면, 1등급 프리미엄이 31만 원을 넘는다면 전기요금만으로는 회수하기 어렵다는 뜻입니다.</p>
 
       <h2 id="baseline">우리 집 사용량에 따라 금액이 달라집니다</h2>
       <p>같은 10.1kWh 차이라도 어느 구간에 얹히느냐에 따라 값이 다릅니다. 월 150kWh 쓰는 집과 450kWh 쓰는 집은 같은 냉장고를 바꿔도 절감액이 두 배 넘게 차이 납니다.</p>
@@ -130,7 +149,13 @@ gtag('config', 'G-9DDC4B0N15');
       <p class="table-note">평소 사용량은 냉장고를 제외한 값이 아니라 냉장고를 포함한 고지서 사용량입니다. 냉장고를 바꿔도 전체 사용량이 줄어드는 것이지 냉장고 몫이 따로 청구되지는 않습니다.</p>
 
       <h2 id="counter">1등급이 오히려 손해인 경우</h2>
-      <p>세 가지입니다. 첫째, 용량이 다르면 등급 비교가 의미 없습니다. 700L 초과 1등급의 중앙값 41.0kWh는 501~700L 3등급(41.3kWh)과 사실상 같습니다. 큰 1등급을 사면서 등급만 보고 안심하면 전기요금은 그대로입니다. 둘째, 1등급 프리미엄이 큰 프리미엄 라인(양문형·도어인도어)은 전기요금만으로는 본전을 못 찾습니다. 셋째, 이미 10년 넘게 쓴 냉장고라면 등급보다 냉매·패킹 상태가 요금을 좌우합니다.</p>
+      <p>세 가지입니다. 모두 등급 숫자와 실제 요금이 어긋나는 자리라, 하나씩만 확인해도 선택이 달라집니다.</p>
+      <ol>
+        <li><strong>용량이 다르면 등급 비교가 의미 없습니다.</strong> 700L 초과 1등급의 중앙값 41.0kWh는 501~700L 3등급(41.3kWh)과 사실상 같습니다. 큰 1등급을 사면서 등급만 보고 안심하면 전기요금은 그대로입니다.</li>
+        <li><strong>프리미엄 라인은 본전을 못 찾습니다.</strong> 1등급 프리미엄이 큰 양문형·도어인도어는 전기요금만으로는 차액을 회수하기 어렵습니다.</li>
+        <li><strong>10년 넘은 냉장고는 등급보다 상태.</strong> 냉매·패킹 상태가 요금을 좌우합니다.</li>
+      </ol>
+
       <p>그래서 실무에서는 이렇게 봅니다. 같은 용량·같은 형태 안에서 라벨 kWh가 10% 이상 차이 나고, 가격 차이가 20만 원 이하라면 1등급이 낫습니다. 반대로 가격 차이가 40만 원을 넘고 우리 집 사용량이 200kWh 아래라면, 그 돈이면 다른 가전을 손보는 편이 효율적입니다.</p>
 
       <h2 id="payback">교체 본전, 이렇게 계산합니다</h2>
@@ -144,7 +169,16 @@ gtag('config', 'G-9DDC4B0N15');
           </tbody>
         </table>
       </div>
-      <p>냉장고는 보통 10년 이상 쓰니 3~4년 안에 본전이 오면 이득입니다. 7년이 넘어가면 제품 수명과 수리비를 같이 봐야 하고, 이때는 전기요금보다 소음·성에·냉각 성능이 교체 이유가 되는 경우가 많습니다.</p>
+
+      <div class="example-box">
+        <span class="ex-label">본전 계산 예시</span>
+        <p>1등급이 20만 원 비싸고 연간 절감액이 31,200원이면 → 200,000 ÷ 31,200 = <strong>6.4년</strong></p>
+        <p>같은 20만 원 차이를 5등급과 비교하면 62,520원 절감 → <strong>3.2년</strong></p>
+      </div>
+
+      <p>냉장고는 보통 10년 이상 쓰니 3~4년 안에 본전이 오면 이득입니다. 7년이 넘어가면 제품 수명과 수리비를 같이 봐야 합니다.</p>
+
+      <p>이때는 전기요금보다 소음·성에·냉각 성능이 교체 이유가 되는 경우가 많습니다.</p>
 
       <h2 id="habits">설정만 바꿔도 줄어드는 몫</h2>
       <p>등급을 못 바꿔도 다음은 바로 효과가 있습니다. 냉장실 3℃, 냉동실 -18℃가 기본이고, 1℃ 낮출 때마다 소비전력이 2~3% 늘어납니다. 문을 오래 열어 두면 그 시간만큼 압축기가 다시 돕니다.</p>
@@ -157,8 +191,7 @@ gtag('config', 'G-9DDC4B0N15');
         <li><strong>김치냉장고는 문 열림에 약합니다.</strong> 뚜껑형이 스탠드형보다 유리하고, 자주 꺼낼 것은 앞쪽에 두세요.</li>
       </ul>
 
-      
-<section class="card card-pad mt-3" id="picks">
+      <section class="card card-pad mt-3" id="picks">
   <h2>그럼 지금 어떤 모델이 잘 나가나</h2>
   <p>같은 용량대에서 라벨 kWh가 낮은 순으로 보고 싶다면 아래 링크를 쓰세요. 400L대와 500L대를 나눠 비교하면 등급 착시를 피할 수 있습니다.</p>
   <div class="pick-grid">
@@ -168,7 +201,6 @@ gtag('config', 'G-9DDC4B0N15');
   </div>
   <p class="table-note">가격과 재고는 시점마다 달라집니다. 링크에서 라벨의 월간소비전력량(kWh)을 확인하고 고르세요. 이 사이트는 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.</p>
 </section>
-
 
       <h2>자주 묻는 것</h2>
       <div class="faq">

@@ -17,6 +17,8 @@
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "건조기 1회 얼마, 매일 돌리면 한 달 얼마일까", "description": "히트펌프·히터식 건조기 1회 소비전력과 월 요금, 400kWh 경계에서 요금이 튀는 사례, 세탁기 등급별 차이를 계산했습니다.", "inLanguage": "ko-KR", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "전기요금 계산소"}, "publisher": {"@type": "Organization", "name": "전기요금 계산소"}, "mainEntityOfPage": "https://cspicks.github.io/guide/dryer-washer.html"}</script>
 <!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
@@ -60,7 +62,14 @@ gtag('config', 'G-9DDC4B0N15');
       <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../index.html#guides">가이드</a></li><li aria-current="page">건조기·세탁기</li></ol></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://cspicks.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://cspicks.github.io/index.html#guides"}, {"@type": "ListItem", "position": 3, "name": "건조기·세탁기"}]}</script>
       <h1>건조기 1회 얼마, 매일 돌리면 한 달 얼마일까</h1>
-      <p class="hero-lead">히트펌프 건조기 1회는 1.2kWh, 히터식은 2.0~2.5kWh입니다. 350kWh 쓰는 집에서 매일 1회면 월 9,000원 안팎이지만, 평소 사용량이 400kWh에 가까우면 같은 사용에 13,000원이 넘습니다. 구간을 넘기 때문입니다.</p>
+      <p class="hero-lead">히트펌프 건조기 1회는 1.2kWh, 히터식은 2.0~2.5kWh입니다. 350kWh 쓰는 집에서 매일 1회면 월 9,000원 안팎이지만, 평소 400kWh에 가까우면 같은 사용에 13,000원이 넘습니다.</p>
+      <p class="qs-kicker">3초 요약 · 이 글의 핵심 숫자</p>
+      <div class="quick-stats">
+        <div class="quick-stat"><b>9,280원</b><span>히트펌프 1회 1.2kWh<br>매일·350kWh 집</span></div>
+        <div class="quick-stat"><b>320원</b><span>히트펌프<br>1회당 요금</span></div>
+        <div class="quick-stat is-amber"><b>23,370원</b><span>히터식 1회 2.04kWh<br>매일 돌릴 때</span></div>
+        <div class="quick-stat is-amber"><b>15,850원</b><span>380kWh 집 주 4회<br>400kWh 넘길 때</span></div>
+      </div>
       <div class="article-meta">
         <span>기준: 2026년 4분기 전기요금표</span>
         <span>최종 수정: 2026-12-12</span>
@@ -73,10 +82,17 @@ gtag('config', 'G-9DDC4B0N15');
     <div class="article-layout">
       <div class="article">
 
-      <p>건조기는 “한 번에 얼마”로 보면 작아 보이는데, 매일 돌리면 이야기가 달라집니다. 히트펌프 1회가 1.2kWh, 히터식·복합식이 2.0~2.5kWh입니다. 한국소비자원 시험에서도 히트펌프 7개 제품의 최대용량 1회 소비전력량이 1,576~2,442Wh로 두 배 가까이 벌어졌습니다.</p>
+      <p>건조기는 "한 번에 얼마"로 보면 작아 보이는데, 매일 돌리면 이야기가 달라집니다. 히트펌프 1회가 1.2kWh, 히터식·복합식이 2.0~2.5kWh입니다.</p>
+
+      <p>한국소비자원 시험에서도 히트펌프 7개 제품의 최대용량 1회 소비전력량이 1,576~2,442Wh로 두 배 가까이 벌어졌습니다.</p>
 
       <div class="callout">
-        <strong>먼저 이 숫자.</strong> 월 350kWh 가구에서 히트펌프 건조기를 하루 1회(월 36kWh) 돌리면 청구액이 9,280원 오릅니다. 같은 조건에서 1회 2.0kWh짜리 제품이면 월 60kWh가 되어 22,930원, 두 배 가까이 차이 납니다.
+        <p><strong>먼저 이 숫자.</strong> 월 350kWh 가구에서 히트펌프 건조기를 하루 1회(월 36kWh) 돌리면 청구액이 <strong>9,280원</strong> 오릅니다.</p>
+        <ul>
+          <li>같은 조건에서 1회 2.0kWh짜리 제품이면 월 60kWh가 되어 22,930원 — 두 배 가까이 차이 납니다.</li>
+          <li>1회당으로 보면 히트펌프 320원, 3등급 420원, 히터식 530원입니다.</li>
+          <li>세탁기 1회는 0.45kWh·120원으로 건조기의 3분의 1 수준입니다.</li>
+        </ul>
       </div>
 
       <h2 id="peruse">1회 요금과 한 달 요금</h2>
@@ -91,11 +107,15 @@ gtag('config', 'G-9DDC4B0N15');
       <p>기준 가구에서 히트펌프 1회는 320원, 3등급은 420원, 히터식은 530원입니다. 한 달 15회면 4,800원과 7,950원으로 벌어지고, 1년이면 5만 원 차이입니다.</p>
 
       <h2 id="boundary">400kWh 경계에서 요금이 튀는 사례</h2>
-      <p>건조기가 무서운 건 1회 값이 아니라 구간을 넘길 때입니다. 평소 380kWh를 쓰는 집이 주 4회(월 31.8kWh) 돌리면 총 411.8kWh가 되어 400kWh를 넘습니다. 이때 늘어나는 금액은 단순히 31.8kWh × 단가가 아니라 <strong>15,850원</strong>입니다. 기본요금이 1,600원에서 7,300원으로 오르고, 넘은 11.8kWh에 307.3원이 붙기 때문입니다.</p>
+      <p>건조기가 무서운 건 1회 값이 아니라 구간을 넘길 때입니다. 평소 380kWh를 쓰는 집이 주 4회(월 31.8kWh) 돌리면 총 411.8kWh가 되어 400kWh를 넘습니다.</p>
+
+      <p>이때 늘어나는 금액은 단순히 31.8kWh × 단가가 아니라 <strong>15,850원</strong>입니다. 기본요금이 1,600원에서 7,300원으로 오르고, 넘은 11.8kWh에 307.3원이 붙기 때문입니다.</p>
+
       <p>평소 사용량이 250kWh라면 같은 사용에 6,800원 수준입니다. 같은 건조기, 같은 횟수인데 집마다 두 배 차이가 나는 이유입니다. 검침일이 가까우면 400kWh를 넘길지 먼저 확인하세요.</p>
 
       <h2 id="washer">세탁기는 생각보다 적게 씁니다</h2>
-      <p>드럼 세탁기 1회는 0.45kWh 안팎으로, 350kWh 가구 기준 120원입니다. 하루 1회면 월 13.5kWh, 3,480원. 건조기의 3분의 1 수준입니다. 다만 온수 세탁은 물을 데우는 데 전기를 쓰므로, 찬물 세탁으로 바꾸면 세탁 에너지의 70~90%가 줄어듭니다.</p>
+      <p>드럼 세탁기 1회는 0.45kWh 안팎으로, 350kWh 가구 기준 120원입니다. 하루 1회면 월 13.5kWh, 3,480원. 건조기의 3분의 1 수준입니다.</p>
+      <p>다만 온수 세탁은 물을 데우는 데 전기를 쓰므로, 찬물 세탁으로 바꾸면 세탁 에너지의 70~90%가 줄어듭니다.</p>
       <div class="table-wrap">
         <table>
           <caption>드럼 세탁기 9kg · 하루 1회 기준</caption>
@@ -109,7 +129,8 @@ gtag('config', 'G-9DDC4B0N15');
       </div>
 
       <h2 id="label">건조기 라벨, 표준용량을 보세요</h2>
-      <p>건조기 등급은 <strong>1kg당 소비전력량(Wh/kg^0.8)</strong>으로 매깁니다. 문제는 표기 방식입니다. 소비자원 시험에서 소형 건조기 8개 중 7개가 표준 건조용량 2.5kg인데 최대 3~4kg으로 광고하고 있었습니다. 내 빨래 양과 맞는 숫자는 표준 용량입니다.</p>
+      <p>건조기 등급은 <strong>1kg당 소비전력량(Wh/kg^0.8)</strong>으로 매깁니다. 문제는 표기 방식입니다.</p>
+      <p>소비자원 시험에서 소형 건조기 8개 중 7개가 표준 건조용량 2.5kg인데 최대 3~4kg으로 광고하고 있었습니다. 내 빨래 양과 맞는 숫자는 표준 용량입니다.</p>
       <p>제품 사양의 소비전력(W)은 순간 최대치라 요금 계산에 그대로 쓸 수 없습니다. 1회 소비전력량(Wh)이 있으면 그 값을, 없으면 1.2kWh(히트펌프)·2.0kWh(히터식)로 어림하면 됩니다.</p>
 
       <h2 id="habits">실제로 줄어드는 습관</h2>
@@ -121,8 +142,7 @@ gtag('config', 'G-9DDC4B0N15');
         <li><strong>겨울 실내 건조.</strong> 습도가 필요한 계절에는 건조기를 덜 돌리는 것만으로 요금과 가습 효과를 같이 얻습니다.</li>
       </ul>
 
-      
-<section class="card card-pad mt-3" id="picks">
+      <section class="card card-pad mt-3" id="picks">
   <h2>그럼 지금 어떤 모델이 잘 나가나</h2>
   <p>16~20kg 히트펌프 1등급 중에서 1회 소비전력량이 낮은 순으로 보세요. 같은 등급이라도 1회 1.2kWh와 1.8kWh는 1년에 4만 원 차이입니다.</p>
   <div class="pick-grid">
@@ -132,7 +152,6 @@ gtag('config', 'G-9DDC4B0N15');
   </div>
   <p class="table-note">가격과 재고는 시점마다 달라집니다. 링크에서 라벨의 월간소비전력량(kWh)을 확인하고 고르세요. 이 사이트는 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.</p>
 </section>
-
 
       <h2>자주 묻는 것</h2>
       <div class="faq">

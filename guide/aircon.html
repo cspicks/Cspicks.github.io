@@ -17,6 +17,8 @@
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "에어컨 전기요금, 26도로 하루 8시간이면 한 달 얼마일까", "description": "벽걸이·스탠드 에어컨을 하루 2~12시간 틀 때 늘어나는 전기요금, 26도와 24도의 차이, 인버터·제습 모드의 실제, 여름 누진 구간을 계산했습니다.", "inLanguage": "ko-KR", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "전기요금 계산소"}, "publisher": {"@type": "Organization", "name": "전기요금 계산소"}, "mainEntityOfPage": "https://cspicks.github.io/guide/aircon.html"}</script>
 <!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
@@ -60,7 +62,14 @@ gtag('config', 'G-9DDC4B0N15');
       <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../index.html#guides">가이드</a></li><li aria-current="page">에어컨 전기요금</li></ol></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://cspicks.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://cspicks.github.io/index.html#guides"}, {"@type": "ListItem", "position": 3, "name": "에어컨 전기요금"}]}</script>
       <h1>에어컨 전기요금, 26도로 하루 8시간이면 한 달 얼마일까</h1>
-      <p class="hero-lead">벽걸이 인버터를 하루 4시간 틀면 66kWh가 늘어 350kWh 가구 기준 17,000원, 8시간이면 132kWh로 43,770원입니다. 8시간에서 금액이 두 배 넘게 뛰는 건 합계가 450kWh를 넘어 3단계로 들어가기 때문입니다. 같은 8시간에서 27도로 맞추면 40,430원으로 내려갑니다.</p>
+      <p class="hero-lead">벽걸이 인버터를 하루 8시간 틀면 132kWh가 늘어 350kWh 가구 기준 43,770원입니다. 같은 8시간에서 27도로 맞추면 40,430원으로 내려갑니다.</p>
+      <p class="qs-kicker">3초 요약 · 이 글의 핵심 숫자</p>
+      <div class="quick-stats">
+        <div class="quick-stat"><b>17,000원</b><span>하루 4시간<br>66kWh 늘어남</span></div>
+        <div class="quick-stat is-amber"><b>43,770원</b><span>하루 8시간·132kWh<br>450kWh 넘어 3단계</span></div>
+        <div class="quick-stat"><b>40,430원</b><span>같은 8시간<br>27도로 맞췄을 때</span></div>
+        <div class="quick-stat is-amber"><b>6,790원</b><span>450kWh 경계를<br>1kWh 넘길 때</span></div>
+      </div>
       <div class="article-meta">
         <span>기준: 2026년 4분기 전기요금표</span>
         <span>최종 수정: 2026-12-12</span>
@@ -73,10 +82,17 @@ gtag('config', 'G-9DDC4B0N15');
     <div class="article-layout">
       <div class="article">
 
-      <p>에어컨 요금은 “몇 시간 틀었나”보다 <strong>그 전기가 어느 누진 단계에 얹히나</strong>로 갈립니다. 같은 100kWh라도 1단계에 얹히면 1만 5천 원, 3단계에 얹히면 3만 6천 원이 넘습니다. 아래 표는 월 350kWh를 쓰는 저압 가구가 7~8월에 에어컨을 추가로 쓸 때 늘어나는 금액입니다.</p>
+      <p>에어컨 요금은 "몇 시간 틀었나"보다 <strong>그 전기가 어느 누진 단계에 얹히는가</strong>로 갈립니다. 같은 100kWh라도 1단계에 얹히면 1만 5천 원, 3단계에 얹히면 3만 6천 원이 넘습니다.</p>
+
+      <p>아래 표는 월 350kWh를 쓰는 저압 가구가 7~8월에 에어컨을 추가로 쓸 때 늘어나는 금액입니다.</p>
 
       <div class="callout">
-        <strong>한 줄 요약.</strong> 벽걸이 인버터(평균 0.55kW)를 하루 4시간이면 66kWh가 늘어 17,000원, 8시간이면 132kWh가 늘어 43,770원입니다. 8시간에서 금액이 확 뛰는 건 합계가 450kWh를 넘겨 3단계로 들어가기 때문입니다. 같은 8시간에서 27도로 맞추면 40,430원, 24도로 낮추면 48,560원입니다.
+        <p><strong>한 줄 요약.</strong> 벽걸이 인버터(평균 0.55kW)를 하루 8시간 틀면 132kWh가 늘어 <strong>43,770원</strong>입니다. 4시간이면 66kWh·17,000원입니다.</p>
+        <ul>
+          <li>8시간에서 금액이 확 뛰는 건 합계가 450kWh를 넘겨 3단계로 들어가기 때문입니다.</li>
+          <li>같은 8시간에서 27도로 맞추면 40,430원, 24도로 낮추면 48,560원입니다.</li>
+          <li>스탠드는 같은 8시간에 312kWh·108,950원으로 벽걸이의 두 배가 넘습니다.</li>
+        </ul>
       </div>
 
       <h2 id="hours">하루 몇 시간이면 얼마</h2>
@@ -93,11 +109,13 @@ gtag('config', 'G-9DDC4B0N15');
       <p class="table-note">벽걸이 평균 소비전력 0.55kW, 스탠드 1.3kW로 잡았습니다. 정격소비전력(예: 2.3kW)을 그대로 8시간 곱하면 실제보다 3~4배 크게 나옵니다. 인버터는 설정온도에 도달하면 출력을 낮추기 때문입니다.</p>
 
       <h2 id="temp">26도와 24도, 숫자로 보면</h2>
-      <p>한국에너지공단 기준으로 설정온도를 1℃ 올리면 소비전력이 7% 안팎 줄어듭니다. 하루 8시간, 한 달 기준으로 26도가 43,770원이라면 27도는 40,430원, 24도는 48,560원입니다. 24도와 26도 차이가 월 4,790원이고, 여기에 8시간 사용으로 450kWh 경계를 넘는지 여부까지 겹치면 체감 차이는 더 커집니다.</p>
+      <p>한국에너지공단 기준으로 설정온도를 1℃ 올리면 소비전력이 7% 안팎 줄어듭니다. 하루 8시간, 한 달 기준으로 26도가 43,770원이라면 27도는 40,430원, 24도는 48,560원입니다.</p>
+      <p>24도와 26도 차이가 월 4,790원이고, 여기에 8시간 사용으로 450kWh 경계를 넘는지 여부까지 겹치면 체감 차이는 더 커집니다.</p>
       <p>선풍기(50W)를 같이 돌리면 시간당 0.05kWh, 하루 8시간이면 월 12kWh로 4,000원 안팎입니다. 26도에 선풍기를 더한 쪽이 24도 단독보다 체감은 비슷하고 요금은 낮습니다.</p>
 
       <h2 id="inverter">인버터인지 정속형인지부터 확인</h2>
-      <p>“인버터는 계속 켜 두는 게 싸다”는 말은 절반만 맞습니다. 인버터는 목표 온도에 가까워지면 압축기 출력을 낮춰 유지 운전을 하고, 정속형은 켜짐·꺼짐을 반복합니다. 확인은 모델명으로 제조사 사이트를 보거나, 실외기 라벨의 정격/최소 소비전력 차이를 보면 됩니다. 최소 소비전력이 정격의 절반 이하로 적혀 있으면 인버터입니다.</p>
+      <p>"인버터는 계속 켜 두는 게 싸다"는 말은 절반만 맞습니다. 인버터는 목표 온도에 가까워지면 압축기 출력을 낮춰 유지 운전을 하고, 정속형은 켜짐·꺼짐을 반복합니다.</p>
+      <p>확인은 모델명으로 제조사 사이트를 보거나, 실외기 라벨의 정격/최소 소비전력 차이를 보면 됩니다. 최소 소비전력이 정격의 절반 이하로 적혀 있으면 인버터입니다.</p>
       <ul>
         <li><strong>30분~1시간 외출</strong>은 27~28도로 두고 나가는 편이 낫습니다.</li>
         <li><strong>2시간 이상 외출</strong>은 끄는 쪽이 유리합니다. 다시 켤 때 초반 20~30분이 가장 많은 전기를 씁니다.</li>
@@ -105,19 +123,26 @@ gtag('config', 'G-9DDC4B0N15');
       </ul>
 
       <h2 id="dehumidify">제습 모드가 더 싸다는 말</h2>
-      <p>제습 모드도 실외기를 돌립니다. 공기를 차갑게 만들어 물을 맺히게 하는 원리가 같아서, 압축기가 완전히 멈추지는 않습니다. 기종에 따라 풍량을 줄이고 압축기 출력을 낮추는 정도의 차이입니다. “제습이 30% 싸다”는 숫자는 특정 기종·조건의 이야기입니다.</p>
+      <p>제습 모드도 실외기를 돌립니다. 공기를 차갑게 만들어 물을 맺히게 하는 원리가 같아서, 압축기가 완전히 멈추지는 않습니다.</p>
+      <p>기종에 따라 풍량을 줄이고 압축기 출력을 낮추는 정도의 차이입니다. "제습이 30% 싸다"는 숫자는 특정 기종·조건의 이야기입니다.</p>
       <p>판단은 간단합니다. 덥고 습하면 26도 냉방, 온도는 괜찮은데 끈적하면 제습입니다. 장마철 밤처럼 선선한데 습할 때 제습이 유용하고, 폭염에 제습만 돌리면 온도가 안 내려가 오히려 오래 돌아갑니다.</p>
 
       <h2 id="tier">여름 누진 구간과 1,000kWh</h2>
       <p>7월 1일~8월 31일은 1단계 300kWh, 2단계 450kWh로 넓어집니다. 450kWh에서 451kWh로 넘으면 기본요금이 1,600원에서 7,300원으로 오르고, 넘은 1kWh에 307.3원이 붙어 청구액이 6,790원 뜁니다. 1,000kWh를 넘으면 초과분에 저압 736.2원/kWh의 슈퍼유저 요금이 붙습니다.</p>
+
+      <div class="example-box">
+        <span class="ex-label">450kWh 경계 계산</span>
+        <p>450kWh → 451kWh: 기본요금 1,600원 → 7,300원, 초과 1kWh에 307.3원</p>
+        <p>합계 <strong>+6,790원</strong> · 1kWh 더 써서 생기는 금액입니다</p>
+      </div>
+
       <p>그래서 8월 말 검침을 앞두고 450kWh에 가깝다면, 마지막 며칠은 에어컨 대신 선풍기·제습기로 버티는 것만으로 6,000원 이상을 아낄 수 있습니다.</p>
 
       <h2 id="grade">등급 차이는 2개월짜리입니다</h2>
       <p>벽걸이 기준 1등급 66kWh, 3등급 79.2kWh, 5등급 94.8kWh입니다. 월 추가 요금은 17,000원, 20,400원, 24,430원. 1등급과 3등급 차이는 월 3,400원이고, 에어컨을 2개월 쓰면 6,800원입니다.</p>
       <p>에어컨은 냉장고처럼 1년 내내 쓰는 가전이 아니라서, 1등급 프리미엄 20만~30만 원을 전기요금만으로 회수하기는 어렵습니다. 대신 1등급·인버터 모델은 소음과 온도 유지가 안정적이라, 10년 넘게 쓸 거라면 쾌적함까지 값에 넣어 판단하는 편이 현실적입니다.</p>
 
-      
-<section class="card card-pad mt-3" id="picks">
+      <section class="card card-pad mt-3" id="picks">
   <h2>그럼 지금 어떤 모델이 잘 나가나</h2>
   <p>평수와 냉방능력부터 맞추고, 같은 능력 안에서 1등급을 고르는 순서가 맞습니다. 벽걸이와 스탠드를 나눠 보세요.</p>
   <div class="pick-grid">
@@ -127,7 +152,6 @@ gtag('config', 'G-9DDC4B0N15');
   </div>
   <p class="table-note">가격과 재고는 시점마다 달라집니다. 링크에서 라벨의 월간소비전력량(kWh)을 확인하고 고르세요. 이 사이트는 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.</p>
 </section>
-
 
       <h2>자주 묻는 것</h2>
       <div class="faq">
