@@ -1121,9 +1121,15 @@ mark, .hl {
   .toc[data-collapsed="true"] .toc-toggle-arrow { transform: rotate(180deg); }
   .toc-toggle:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 4px; }
 
-  .toc ol { transition: max-height 0.3s ease, opacity 0.22s ease, margin-top 0.3s ease; }
-  .toc[data-collapsed="true"] ol { max-height: 0; opacity: 0; margin-top: 0; overflow: hidden; }
-  .toc[data-collapsed="false"] ol { opacity: 1; margin-top: 10px; overflow: hidden; }
+  .toc ol { transition: max-height 0.3s ease, opacity 0.22s ease, margin-top 0.3s ease, visibility 0s linear 0s; }
+  .toc[data-collapsed="true"] ol {
+    max-height: 0; opacity: 0; margin-top: 0; overflow: hidden; visibility: hidden;
+    transition: max-height 0.3s ease, opacity 0.22s ease, margin-top 0.3s ease, visibility 0s linear 0.3s;
+  }
+  .toc[data-collapsed="false"] ol {
+    opacity: 1; margin-top: 10px; overflow: hidden; visibility: visible;
+    transition: max-height 0.3s ease, opacity 0.22s ease, margin-top 0.3s ease, visibility 0s linear 0s;
+  }
 
   /* 목차 항목을 눌러 이동할 때는 애니메이션 없이 접어 스크롤 위치가 밀리지 않게 */
   .toc.is-instant ol { transition: none; }
