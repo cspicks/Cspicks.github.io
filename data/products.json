@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "howto": "쿠팡파트너스에서 상품 링크(link.coupang.com/a/...)를 만들어 partnerUrl에 붙여넣으면 코드 수정 없이 반영됩니다.",
     "partnerTag": "AF2968307",
     "notice": "이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다."
@@ -96,6 +96,16 @@
     "dishwasher": {
       "label": "12인용 식기세척기 보기",
       "keyword": "12인용 식기세척기",
+      "partnerUrl": ""
+    },
+    "electric-mat": {
+      "label": "전기장판·온수매트 보기",
+      "keyword": "전기장판 1인용",
+      "partnerUrl": ""
+    },
+    "energy-meter": {
+      "label": "전력측정기·스마트플러그 보기",
+      "keyword": "전력측정기 스마트플러그",
       "partnerUrl": ""
     }
   }

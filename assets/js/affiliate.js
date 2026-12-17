@@ -30,7 +30,9 @@
     heater: { label: '온풍기 보기', keyword: '온풍기', partnerUrl: '' },
     induction: { label: '3구 인덕션 보기', keyword: '3구 인덕션', partnerUrl: '' },
     gasrange: { label: '3구 가스레인지 보기', keyword: '가스레인지 3구', partnerUrl: '' },
-    dishwasher: { label: '12인용 식기세척기 보기', keyword: '12인용 식기세척기', partnerUrl: '' }
+    dishwasher: { label: '12인용 식기세척기 보기', keyword: '12인용 식기세척기', partnerUrl: '' },
+    'electric-mat': { label: '전기장판·온수매트 보기', keyword: '전기장판 1인용', partnerUrl: '' },
+    'energy-meter': { label: '전력측정기·스마트플러그 보기', keyword: '전력측정기 스마트플러그', partnerUrl: '' }
   };
 
   function buildUrl(item) {
