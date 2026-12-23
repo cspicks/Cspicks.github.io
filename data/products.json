@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "howto": "쿠팡파트너스에서 상품 링크(link.coupang.com/a/...)를 만들어 partnerUrl에 붙여넣으면 코드 수정 없이 반영됩니다.",
     "partnerTag": "AF2968307",
     "notice": "이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다."
@@ -111,6 +111,16 @@
     "water-purifier": {
       "label": "냉온정수기·정수기 보기",
       "keyword": "냉온정수기",
+      "partnerUrl": ""
+    },
+    "gaming-pc": {
+      "label": "게이밍 PC 보기",
+      "keyword": "게이밍PC",
+      "partnerUrl": ""
+    },
+    "monitor": {
+      "label": "27인치 모니터 보기",
+      "keyword": "27인치 모니터",
       "partnerUrl": ""
     }
   }

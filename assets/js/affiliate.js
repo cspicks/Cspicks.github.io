@@ -33,7 +33,9 @@
     dishwasher: { label: '12인용 식기세척기 보기', keyword: '12인용 식기세척기', partnerUrl: '' },
     'electric-mat': { label: '전기장판·온수매트 보기', keyword: '전기장판 1인용', partnerUrl: '' },
     'energy-meter': { label: '전력측정기·스마트플러그 보기', keyword: '전력측정기 스마트플러그', partnerUrl: '' },
-    'water-purifier': { label: '냉온정수기·정수기 보기', keyword: '냉온정수기', partnerUrl: '' }
+    'water-purifier': { label: '냉온정수기·정수기 보기', keyword: '냉온정수기', partnerUrl: '' },
+    'gaming-pc': { label: '게이밍 PC 보기', keyword: '게이밍PC', partnerUrl: '' },
+    monitor: { label: '27인치 모니터 보기', keyword: '27인치 모니터', partnerUrl: '' }
   };
 
   function buildUrl(item) {
