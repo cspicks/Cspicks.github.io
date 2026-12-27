@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>슈퍼유저 요금 — 전기요금 1,000kWh 초과 폭탄, 1,200kWh 476,310원 | 전기요금 계산소</title>
+<meta name="description" content="하계(7~8월)·동계(12~2월)에 월 1,000kWh를 넘으면 초과분에 저압 736.2원/kWh(고압 601.3원)가 붙습니다. 990·1,000·1,001·1,200·1,500kWh 실제 청구액과 12월·8월·11월 차이, 1,000kWh를 넘기는 가전 조합, 줄이는 순서까지 정리했습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://cspicks.github.io/guide/superuser-tariff.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="전기요금 계산소">
+<meta property="og:title" content="슈퍼유저 요금 — 전기요금 1,000kWh 초과 폭탄 기준 정리 | 전기요금 계산소">
+<meta property="og:description" content="12월 저압 1,000kWh 307,220원 → 1,200kWh 476,310원 → 1,500kWh 729,950원. 1,000kWh를 넘는 1kWh에는 부가세까지 약 845원이 붙습니다. 3~6월·9~11월에는 슈퍼유저가 없어 1,200kWh가 379,630원입니다.">
+<meta property="og:url" content="https://cspicks.github.io/guide/superuser-tariff.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "전기요금 계산소", "url": "https://cspicks.github.io/", "inLanguage": "ko-KR", "description": "한국전력 주택용 전기요금 누진제 계산기와 가전 에너지소비효율 비교."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "슈퍼유저 요금, 1,000kWh 넘으면 얼마가 되나", "description": "하계(7~8월)·동계(12~2월)에 월 1,000kWh를 넘으면 초과분에 저압 736.2원/kWh(고압 601.3원)가 붙습니다. 990·1,000·1,001·1,200·1,500kWh 실제 청구액과 12월·8월·11월 차이, 1,000kWh를 넘기는 가전 조합, 줄이는 순서를 정리했습니다.", "inLanguage": "ko-KR", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "전기요금 계산소"}, "publisher": {"@type": "Organization", "name": "전기요금 계산소"}, "mainEntityOfPage": "https://cspicks.github.io/guide/superuser-tariff.html"}</script>
+<!-- Google AdSense: 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
+<meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<!-- Google tag (gtag.js) — GA4 (G-9DDC4B0N15) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9DDC4B0N15"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-9DDC4B0N15');
+</script>
+<script defer src="../assets/js/analytics.js"></script>
+<script defer src="../assets/js/toc.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 9.8h-6.4L13 2Z"/></svg>
+      </span>
+      <span>전기요금 계산소<span class="brand-sub">가전 효율 · 누진제 계산</span></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#calculator">계산기</a>
+      <a href="../index.html#compare">가전 비교</a>
+      <a href="../index.html#rates">요금표</a>
+      <a href="../index.html#guides" aria-current="page">가이드</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../index.html#guides">가이드</a></li><li aria-current="page">슈퍼유저 요금 (1,000kWh 초과)</li></ol></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://cspicks.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://cspicks.github.io/index.html#guides"}, {"@type": "ListItem", "position": 3, "name": "슈퍼유저 요금 (1,000kWh 초과)"}]}</script>
+      <h1>슈퍼유저 요금, 1,000kWh 넘으면 얼마가 되나</h1>
+      <p class="hero-lead">누진세는 3단계에서 끝나지 않습니다. 7~8월과 12~2월에 한 달 1,000kWh를 넘기면 초과분에 저압 736.2원/kWh가 붙고, 12월 1,200kWh는 476,310원입니다.</p>
+      <p class="qs-kicker">3초 요약 · 이 글의 핵심 숫자</p>
+      <div class="quick-stats">
+        <div class="quick-stat"><b>736.2원</b><span>1,000kWh 초과분 1kWh<br>저압 · 고압 601.3원</span></div>
+        <div class="quick-stat"><b>5개월</b><span>1년 중 적용 기간<br>7~8월 · 12~2월</span></div>
+        <div class="quick-stat"><b>+840원</b><span>1,000→1,001kWh<br>초과분 1kWh는 약 845원</span></div>
+        <div class="quick-stat is-amber"><b>476,310원</b><span>12월 저압 1,200kWh<br>11월은 379,630원</span></div>
+      </div>
+      <div class="article-meta">
+        <span>기준: 2026년 4분기 전기요금표 · 주택용 저압</span>
+        <span>최종 수정: 2026-12-27</span>
+        <span>읽는 시간 약 6분</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap section">
+    <div class="article-layout">
+      <div class="article">
+      <p>주택용 전기요금표에는 3단계 말고 슈퍼유저 요금 줄이 하나 더 있습니다. 1,000kWh 초과분에 저압 736.2원/kWh가 붙고, 이 줄은 1년 중 다섯 달만 작동합니다.</p>
+
+      <div class="callout">
+        <p><strong>한 줄 요약.</strong> 12월 저압 1,000kWh는 307,220원이지만 1,200kWh는 <strong>476,310원</strong>, 1,500kWh는 <strong>729,950원</strong>입니다. 1,000kWh를 넘는 1kWh에는 부가세까지 <strong>약 845원</strong>이 붙습니다.</p>
+        <ul>
+          <li>하계 7~8월·동계 12~2월에만 붙고, 3~6월·9~11월에는 없습니다.</li>
+          <li>같은 1,200kWh라도 12월 476,310원, 11월 379,630원으로 96,680원 차이입니다.</li>
+        </ul>
+      </div>
+
+      <h2 id="when">언제, 얼마나 넘으면 붙나</h2>
+      <p>조건은 두 가지뿐입니다. 하계(7월 1일~8월 31일)나 동계(12월 1일~2월 말일)에 한 달 사용량이 1,000kWh를 넘으면, 넘은 부분에만 슈퍼유저 단가가 붙습니다.</p>
+      <p>저압은 736.2원/kWh로 3단계(307.3원)의 2.40배, 1단계(120.0원)의 6.1배입니다. 고압은 601.3원/kWh로 3단계(242.3원)의 2.48배입니다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>슈퍼유저 요금 적용 기간과 초과분 단가 (2026년 4분기)</caption>
+          <thead><tr><th>구분</th><th>적용 기간</th><th>기준</th><th>저압</th><th>고압</th></tr></thead>
+          <tbody>
+            <tr><td>하계</td><td>7월 1일~8월 31일 (2개월)</td><td>월 1,000kWh 초과분</td><td>736.2원/kWh</td><td>601.3원/kWh</td></tr>
+            <tr><td>동계</td><td>12월 1일~2월 말일 (3개월)</td><td>월 1,000kWh 초과분</td><td>736.2원/kWh</td><td>601.3원/kWh</td></tr>
+            <tr><td>기타계절</td><td>3~6월·9~11월</td><td>없음 (3단계까지)</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">「1,000kWh 초과 전력량요금은 736.2원/kWh 적용」 — 한국전력 주택용 전력 요금표.</p>
+
+      <p>전체 사용량에 736.2원이 매겨지는 게 아닙니다. 1,200kWh라면 앞의 1,000kWh는 1~3단계 단가를, 뒤의 200kWh에만 736.2원을 붙입니다.</p>
+      <p>동계에도 누진 구간은 200·400kWh 그대로로, 겨울에는 슈퍼유저 줄만 추가됩니다.</p>
+
+      <h2 id="bill">990·1,000·1,001·1,200·1,500kWh 실제 청구액</h2>
+      <p>기본요금·전력량요금에 기후환경요금 9원, 연료비조정요금 5원(2026년 4분기), 부가세 10%, 전력산업기반기금 2.7%를 더하고 10원 미만을 버린 금액입니다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>주택용 저압 청구액 — 동계·하계·기타계절 비교</caption>
+          <thead><tr><th>월 사용량</th><th>동계 (12~2월)</th><th>하계 (7~8월)</th><th>기타계절 (3~6·9~11월)</th></tr></thead>
+          <tbody>
+            <tr><td>990kWh</td><td>303,590원</td><td>287,710원</td><td>303,590원</td></tr>
+            <tr><td>1,000kWh</td><td>307,220원</td><td>291,320원</td><td>307,220원</td></tr>
+            <tr><td>1,001kWh</td><td><strong>308,060원</strong></td><td>292,170원</td><td>307,570원</td></tr>
+            <tr><td>1,200kWh</td><td><strong>476,310원</strong></td><td>460,420원</td><td>379,630원</td></tr>
+            <tr><td>1,500kWh</td><td><strong>729,950원</strong></td><td>714,060원</td><td>488,260원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">부가세 10%·기금 2.7% 반영, 10원 미만 절사. 복지할인·TV수신료·검침일 일할 계산은 뺐습니다.</p>
+
+      <p>1,000kWh에서 1kWh를 더 쓰면 840원이 오릅니다. 1,100kWh까지 늘리면 391,760원(+84,540원), 1,200kWh면 476,310원(+169,090원), 1,500kWh면 729,950원(+422,730원)입니다.</p>
+      <p>1,000kWh를 넘는 1kWh의 값은 736.2원에 기후환경·연료비 14원을 더한 750.2원, 여기에 부가세와 기금을 얹어 <mark class="hl">약 845원</mark>입니다. 100kWh면 84,540원입니다.</p>
+
+      <div class="example-box">
+        <span class="ex-label">계산 예시 · 동계 1,200kWh 저압</span>
+        <p>전력량요금 = 200×120.0 + 200×214.6 + 600×307.3 + 200×736.2 = 398,540원. 기본요금 7,300 + 기후환경 10,800 + 연료비조정 6,000을 더한 422,640원에 부가세 42,264원, 기금 11,410원을 붙여 <strong>476,310원</strong>입니다.</p>
+      </div>
+
+      <p>아파트 고압은 단가가 낮아 12월 1,000kWh 249,330원, 1,200kWh 388,020원, 1,500kWh 596,050원입니다. 11월 1,200kWh는 307,100원이니 동계와 80,920원 차이입니다.</p>
+      <p>다만 고압도 1,000kWh를 넘는 1kWh는 601.3원 기준 <strong>약 678원</strong>이라 초과분이 비싼 구조는 같습니다.</p>
+
+      <h2 id="season">같은 1,200kWh, 8월·12월·11월은 다릅니다</h2>
+      <p>8월과 12월 모두 1,000kWh를 넘으면 슈퍼유저가 붙지만 금액은 다릅니다. 하계는 1단계 300kWh, 2단계 450kWh로 구간이 넓어 1,000kWh까지의 요금이 15,900원 쌉니다.</p>
+      <p>그래서 1,200kWh는 8월 460,420원, 12월 476,310원입니다. 슈퍼유저가 없는 11월은 379,630원으로 12월과 <mark class="hl">96,680원</mark> 차이입니다.</p>
+      <p>1,500kWh면 12월 729,950원, 11월 488,260원으로 차이가 241,690원까지 벌어집니다. 난방을 가장 많이 하는 1~2월이 동계에 들어가는 게 겨울 고지서가 무거운 이유입니다.</p>
+      <p>검침일이 6월 말·8월 말·11월 말에 걸치면 계절 경계 초과분은 일수계산을 거칩니다.</p>
+
+      <h2 id="who">어떤 집이 1,000kWh를 넘기나</h2>
+      <p>4인 가구 월 평균은 386.7kWh, 3인 가구는 345.9kWh입니다. 1,000kWh는 4인 평균의 2.6배로, 하루 33.3kWh를 꾸준히 써야 닿는 양입니다.</p>
+      <p>겨울에 이 선을 넘기는 주범은 난방입니다. 2,000W 온풍기는 하루 8시간이면 480kWh, 12시간이면 720kWh입니다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>난방기기 한 대가 한 달에 쓰는 전력량 (하루 사용 기준)</caption>
+          <thead><tr><th>기기</th><th>소비전력</th><th>하루 사용</th><th>월 사용량</th></tr></thead>
+          <tbody>
+            <tr><td>전기장판 1인용</td><td>59W</td><td>8시간</td><td>14.2kWh</td></tr>
+            <tr><td>전기온풍기</td><td>2,000W</td><td>4시간</td><td>240kWh</td></tr>
+            <tr><td>전기온풍기</td><td>2,000W</td><td>8시간</td><td>480kWh</td></tr>
+            <tr><td>전기온풍기</td><td>2,000W</td><td>12시간</td><td>720kWh</td></tr>
+            <tr><td>전기히터 2대</td><td>2,000W×2</td><td>8시간</td><td>960kWh</td></tr>
+            <tr><td>스탠드 에어컨 (하계)</td><td>2,000W</td><td>12시간</td><td>720kWh</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">W × 하루 시간 × 30일 ÷ 1,000으로 계산한 정격 기준값입니다. 인버터 에어컨은 실제 평균 전력이 정격보다 낮습니다.</p>
+
+      <p>평소 700kWh를 쓰는 집이 온풍기 2,000W를 하루 8시간 켜면 1,180kWh가 되어 12월 459,390원입니다. 안 켰을 때 198,580원과 차이가 260,810원입니다.</p>
+      <p>전기차도 더합니다. 70kWh 배터리를 월 4회 완충하면 280kWh입니다. 평소 700kWh 집은 980kWh로 선을 피하지만, 750kWh 집은 1,030kWh가 되어 332,570원이 됩니다.</p>
+      <p>여름에는 에어컨 2대입니다. 거실 스탠드 2,000W와 안방 벽걸이 900W를 하루 12시간씩 틀면 정격 기준 1,044kWh입니다.</p>
+
+      <h2 id="cut">1,000kWh 아래로 줄이는 순서</h2>
+      <p>슈퍼유저 1kWh는 부가세와 기금까지 약 830원입니다. 같은 열 1kWh를 도시가스 22.5268원/MJ로 보일러 효율 90% 가정으로 내면 90원 안팎이라 <mark class="hl">9배 차이</mark>입니다. 난방을 전기에서 가스로 옮기는 게 먼저입니다.</p>
+      <ul>
+        <li><strong>켜는 시간부터 줄입니다.</strong> 700kWh 집 온풍기 2,000W를 하루 8시간(1,180kWh, 459,390원)에서 4시간(940kWh, 285,480원)으로 줄이면 173,910원이 빠집니다.</li>
+        <li><strong>10일 단위로 페이스를 봅니다.</strong> 1,000kWh는 하루 33.3kWh입니다. 10일까지 333kWh, 20일까지 667kWh를 넘었으면 슈퍼유저 페이스입니다.</li>
+        <li><strong>1,000kWh에 닿기 전에 끊습니다.</strong> 1,100kWh를 1,000kWh로 줄이면 84,540원이 빠집니다. 넘은 뒤에는 1kWh마다 845원이라 늦습니다.</li>
+      </ul>
+      <p>5인 이상·자녀 3인 이상·36개월 미만 영아 가구는 전기요금계의 30%를 월 16,000원 한도로 할인받습니다. 1,200kWh 집에서도 476,310원이 458,270원으로 줄어드는 정도입니다.</p>
+
+<section class="card card-pad mt-3" id="picks">
+  <h2>1,000kWh 페이스 확인에 쓸 것</h2>
+  <p>한 달을 기다리지 말고 전력측정기나 한전ON 앱으로 누적 사용량을 먼저 보세요.</p>
+  <div class="pick-grid">
+    <a class="btn btn-affiliate" data-affiliate="energy-meter" data-affiliate-label href="#">전력측정기·스마트플러그 보기</a>
+    <a class="btn btn-affiliate" data-affiliate="heater" data-affiliate-label href="#">온풍기 보기</a>
+    <a class="btn btn-affiliate" data-affiliate="aircon-stand" data-affiliate-label href="#">스탠드 에어컨 1등급 보기</a>
+    <a class="btn btn-affiliate" data-affiliate="electric-mat" data-affiliate-label href="#">전기장판·온수매트 보기</a>
+  </div>
+  <p class="table-note">이 사이트는 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.</p>
+</section>
+
+      <h2>자주 묻는 것</h2>
+      <div class="faq">
+        <details><summary>1,000kWh를 넘으면 전기요금 전체가 736.2원인가요?</summary><div><p>아닙니다. 1,000kWh까지는 1~3단계 단가를 그대로 쓰고, 1,000kWh를 넘는 부분에만 736.2원(고압 601.3원)을 붙입니다.</p></div></details>
+        <details><summary>3~6월이나 9~11월에 1,000kWh를 넘으면요?</summary><div><p>슈퍼유저 요금이 없습니다. 3단계 307.3원이 그대로 이어져 1,200kWh도 379,630원, 1,500kWh도 488,260원입니다.</p></div></details>
+        <details><summary>아파트 고압은 슈퍼유저가 얼마인가요?</summary><div><p>601.3원/kWh입니다. 12월 1,200kWh면 388,020원으로 저압(476,310원)보다 88,290원 쌉니다.</p></div></details>
+      </div>
+
+        <section class="related">
+          <h2>이어서 보면 좋은 글</h2>
+          <ul><li><a href="/index.html#calculator">우리 집 전기요금 계산하기</a></li><li><a href="/guide/family-household.html">3~4인 가구 평균 사용량과 400kWh 경계</a></li><li><a href="/guide/high-vs-low-voltage.html">아파트 고압 vs 빌라·단독 저압</a></li><li><a href="/guide/bathroom-heater.html">욕실 온풍기·PTC 히터 하루 2시간 요금</a></li><li><a href="/guide/aircon.html">에어컨 26도·하루 8시간 전기요금</a></li></ul>
+        </section>
+      </div>
+      <aside class="toc" aria-label="목차">
+        <h2>목차</h2>
+        <ol><li><a href="#when">언제, 얼마나 넘으면 붙나</a></li><li><a href="#bill">990~1,500kWh 청구액</a></li><li><a href="#season">8월·12월·11월 차이</a></li><li><a href="#who">1,000kWh를 넘기는 집</a></li><li><a href="#cut">1,000kWh 아래로 줄이기</a></li><li><a href="#picks">확인에 쓸 것</a></li></ol>
+      </aside>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>전기요금 계산소</h2>
+        <p class="footer-disclaimer">
+          한국전력공사 전기공급약관의 주택용 전력 요금표와 기후에너지환경부 고시(효율관리기자재 운용규정)를 근거로
+          누진제 전기요금과 가전 효율 차이를 계산합니다. 모든 계산은 이용자 브라우저에서만 이루어지고,
+          입력한 사용량은 어디에도 저장되지 않습니다.
+        </p>
+        <p class="footer-disclaimer">
+          이 사이트는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.
+          계산 결과는 참고용이며 실제 청구액과 다를 수 있습니다.
+        </p>
+      </div>
+      <div>
+        <h2>가이드</h2>
+        <ul>
+          <li><a href="../guide/refrigerator.html">냉장고 1등급 vs 3등급</a></li>
+          <li><a href="../guide/aircon.html">에어컨 전기요금</a></li>
+          <li><a href="../guide/dryer-washer.html">건조기·세탁기</a></li>
+          <li><a href="../guide/dehumidifier-airpurifier.html">제습기·공기청정기</a></li>
+          <li><a href="../guide/electric-mat.html">전기장판·카본매트</a></li>
+          <li><a href="../guide/bathroom-heater.html">욕실 온풍기·PTC 히터</a></li>
+          <li><a href="../guide/induction-vs-gas.html">인덕션 vs 가스레인지</a></li>
+          <li><a href="../guide/dishwasher.html">식기세척기 전기·수도요금</a></li>
+          <li><a href="../guide/single-household.html">1인 가구 원룸 전기세</a></li>
+          <li><a href="../guide/family-household.html">3~4인 가구 평균 사용량</a></li>
+          <li><a href="../guide/high-vs-low-voltage.html">아파트 고압 vs 저압</a></li>
+          <li><a href="../guide/welfare-discount.html">다자녀·출산가구 30% 할인</a></li>
+          <li><a href="../guide/tv-size.html">TV 55·65·75인치 전기요금</a></li>
+          <li><a href="../guide/water-purifier.html">냉온정수기 vs 직수정수기</a></li>
+          <li><a href="../guide/pc-gaming-monitor.html">컴퓨터·게이밍 PC·모니터</a></li>
+          <li><a href="../guide/styler.html">스타일러(의류관리기)</a></li>
+          <li><a href="../guide/food-waste-disposer.html">음식물처리기 건조분쇄 vs 미생물</a></li>
+          <li><a href="../guide/kimchi-fridge.html">김치냉장고 스탠드형 vs 뚜껑형</a></li>
+          <li><a href="../guide/superuser-tariff.html">슈퍼유저 요금 1,000kWh 초과</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>사이트</h2>
+        <ul>
+          <li><a href="../index.html#calculator">전기요금 계산기</a></li>
+          <li><a href="../about.html">소개 · 데이터 출처</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관 · 면책</a></li>
+          <li><a href="../sitemap.xml">사이트맵</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 전기요금 계산소. 계산 기준: 2026년 4분기 전기요금표.</span>
+      <span>요금·등급 기준은 고시 개정으로 바뀔 수 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/affiliate.js" defer></script>
+<script defer>
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Affiliate === 'undefined') return;
+  fetch('../data/products.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (d && d.items) {
+        Object.keys(d.items).forEach(function (k) { Affiliate.PRODUCTS[k] = d.items[k]; });
+        if (d.meta && d.meta.partnerTag) Affiliate.CONFIG.partnerTag = d.meta.partnerTag;
+      }
+      Affiliate.apply();
+    })
+    .catch(function () { Affiliate.apply(); });
+});
+</script>
+</body>
+</html>
