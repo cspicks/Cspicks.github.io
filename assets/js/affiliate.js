@@ -36,7 +36,8 @@
     'energy-meter': { label: '전력측정기·스마트플러그 보기', keyword: '전력측정기 스마트플러그', partnerUrl: '' },
     'water-purifier': { label: '냉온정수기·정수기 보기', keyword: '냉온정수기', partnerUrl: '' },
     'gaming-pc': { label: '게이밍 PC 보기', keyword: '게이밍PC', partnerUrl: '' },
-    monitor: { label: '27인치 모니터 보기', keyword: '27인치 모니터', partnerUrl: '' }
+    monitor: { label: '27인치 모니터 보기', keyword: '27인치 모니터', partnerUrl: '' },
+    'power-strip': { label: '개별 스위치 멀티탭 보기', keyword: '개별 스위치 멀티탭', partnerUrl: '' }
   };
 
   function buildUrl(item) {
